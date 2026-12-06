@@ -68,7 +68,7 @@ public class BlockSelectorManagerFragment extends qA {
         }
 
         binding.list.setAdapter(adapter);
-        adapter.submitList(selectors);
+        adapter.submitList(new ArrayList<>(selectors));
 
         binding.createNew.setOnClickListener(v -> showCreateEditDialog(0, false));
 
@@ -170,7 +170,7 @@ public class BlockSelectorManagerFragment extends qA {
                 selectors.set(index, new Selector(selectorTitle, selectorName, selectors.get(index).getData()));
             }
             saveAllSelectors();
-            adapter.notifyDataSetChanged();
+            adapter.submitList(new ArrayList<>(selectors));
             v.dismiss();
         });
         dialog.setNegativeButton(R.string.common_word_cancel, (v, which) -> v.dismiss());
@@ -199,7 +199,7 @@ public class BlockSelectorManagerFragment extends qA {
             showConfirmationDialog(Helper.getResString(R.string.block_selector_confirm_delete_selector), confirmDialog -> {
                 selectors.remove(index);
                 saveAllSelectors();
-                adapter.notifyDataSetChanged();
+                adapter.submitList(new ArrayList<>(selectors));
                 confirmDialog.dismiss();
             }, DialogInterface::dismiss);
         });
@@ -272,7 +272,7 @@ public class BlockSelectorManagerFragment extends qA {
                 if (selector != null) {
                     selectors.add(selector);
                     saveAllSelectors();
-                    adapter.notifyDataSetChanged();
+                    adapter.submitList(new ArrayList<>(selectors));
                 } else {
                     SketchwareUtil.toastError(Helper.getResString(R.string.block_selector_select_file_with_selector_items));
                 }
@@ -281,7 +281,7 @@ public class BlockSelectorManagerFragment extends qA {
                 if (selectorsN != null) {
                     selectors.addAll(selectorsN);
                     saveAllSelectors();
-                    adapter.notifyDataSetChanged();
+                    adapter.submitList(new ArrayList<>(selectors));
                 } else {
                     SketchwareUtil.toastError(Helper.getResString(R.string.block_selector_select_file_with_selector_items));
                 }

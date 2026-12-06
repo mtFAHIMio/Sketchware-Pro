@@ -73,7 +73,7 @@ public class BlockSelectorDetailsFragment extends qA {
                 (selector, indexA) -> showActionsDialog(indexA)
         );
 
-        adapter.submitList(selectors.get(index).getData());
+        adapter.submitList(new ArrayList<>(selectors.get(index).getData()));
         binding.list.setAdapter(adapter);
 
         binding.createNew.setOnClickListener(v -> showCreateEditDialog(false, 0));
@@ -140,7 +140,7 @@ public class BlockSelectorDetailsFragment extends qA {
                     selectors.get(index).getData().set(indexA, newItem);
                 }
                 saveAll();
-                adapter.notifyDataSetChanged();
+                adapter.submitList(new ArrayList<>(selectors.get(index).getData()));
             }
             v.dismiss();
         });
@@ -170,7 +170,7 @@ public class BlockSelectorDetailsFragment extends qA {
                     confirmDialog -> {
                         selectors.get(index).getData().remove(indexA);
                         saveAll();
-                        adapter.notifyDataSetChanged();
+                        adapter.submitList(new ArrayList<>(selectors.get(index).getData()));
                         confirmDialog.dismiss();
                     },
                     DialogInterface::dismiss
