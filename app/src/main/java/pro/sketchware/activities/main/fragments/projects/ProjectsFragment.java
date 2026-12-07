@@ -179,6 +179,7 @@ public class ProjectsFragment extends DA {
                         @Override
                         public boolean onQueryTextChange(String s) {
                             projectsAdapter.filterData(s);
+                            binding.myprojects.post(projectsAdapter::refreshItemBackgrounds);
                             return false;
                         }
 
@@ -243,6 +244,7 @@ public class ProjectsFragment extends DA {
                         projectsAdapter.setAllProjects(projectsList);
                         if (projectsSearchView != null)
                             projectsAdapter.filterData(projectsSearchView.getQuery().toString());
+                        binding.myprojects.post(projectsAdapter::refreshItemBackgrounds);
                     }
                 });
             }

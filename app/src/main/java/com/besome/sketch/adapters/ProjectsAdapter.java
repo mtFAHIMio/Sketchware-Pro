@@ -41,6 +41,7 @@ import pro.sketchware.databinding.BottomSheetProjectOptionsBinding;
 import pro.sketchware.databinding.MyprojectsItemBinding;
 
 public class ProjectsAdapter extends ListAdapter<HashMap<String, Object>, ProjectsAdapter.ProjectViewHolder> {
+    private static final Object BACKGROUND_UPDATE = new Object();
     private static final DiffUtil.ItemCallback<HashMap<String, Object>> DIFF_CALLBACK = new DiffUtil.ItemCallback<>() {
         @Override
         public boolean areItemsTheSame(@NonNull HashMap<String, Object> oldItem, @NonNull HashMap<String, Object> newItem) {
@@ -95,6 +96,10 @@ public class ProjectsAdapter extends ListAdapter<HashMap<String, Object>, Projec
         submitList(newProjects);
     }
 
+    public void refreshItemBackgrounds() {
+        notifyItemRangeChanged(0, getCurrentList().size(), BACKGROUND_UPDATE);
+    }
+
     private boolean matchesQuery(HashMap<String, Object> projectMap, String searchQuery) {
         searchQuery = searchQuery.toLowerCase();
         for (String key : Arrays.asList("sc_id", "my_ws_name", "my_app_name", "my_sc_pkg_name")) {
@@ -116,6 +121,15 @@ public class ProjectsAdapter extends ListAdapter<HashMap<String, Object>, Projec
         } else {
             return R.drawable.project_item_shape_middle;
         }
+    }
+
+    @Override
+    public void onBindViewHolder(@NonNull ProjectViewHolder holder, int position, @NonNull List<Object> payloads) {
+        if (!payloads.isEmpty() && payloads.contains(BACKGROUND_UPDATE)) {
+            holder.itemView.setBackgroundResource(getShapedBackgroundForList(getCurrentList(), position));
+            return;
+        }
+        super.onBindViewHolder(holder, position, payloads);
     }
 
     @Override
