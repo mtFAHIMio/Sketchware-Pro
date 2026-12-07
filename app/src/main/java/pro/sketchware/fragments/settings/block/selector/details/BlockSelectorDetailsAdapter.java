@@ -8,11 +8,14 @@ import androidx.recyclerview.widget.DiffUtil;
 import androidx.recyclerview.widget.ListAdapter;
 import androidx.recyclerview.widget.RecyclerView;
 
+import java.util.List;
+
 import pro.sketchware.databinding.LayoutBlockSelectorBinding;
 import pro.sketchware.fragments.settings.block.selector.BlockSelectorAdapter.OnClickListener;
 import pro.sketchware.utility.UI;
 
 public class BlockSelectorDetailsAdapter extends ListAdapter<String, BlockSelectorDetailsAdapter.BlockSelectorDetailsAdapterViewHolder> {
+    private static final Object BACKGROUND_UPDATE = new Object();
 
     public final OnClickListener onClick;
 
@@ -31,9 +34,25 @@ public class BlockSelectorDetailsAdapter extends ListAdapter<String, BlockSelect
     }
 
     @Override
+    public void onBindViewHolder(@NonNull BlockSelectorDetailsAdapterViewHolder holder, int position, @NonNull List<Object> payloads) {
+        if (!payloads.isEmpty() && payloads.contains(BACKGROUND_UPDATE)) {
+            holder.itemView.setBackgroundResource(UI.getShapedBackgroundForList(getCurrentList(), position));
+            return;
+        }
+        super.onBindViewHolder(holder, position, payloads);
+    }
+
+    @Override
     public void onBindViewHolder(@NonNull BlockSelectorDetailsAdapterViewHolder holder, int position) {
         holder.bind(getItem(position), position);
         holder.itemView.setBackgroundResource(UI.getShapedBackgroundForList(getCurrentList(), position));
+    }
+
+    // The item shape depends on the position (rounded top/bottom of the group),
+    // so after a move or filter the backgrounds are re-applied with a payload
+    // (notifyItemRangeChanged) instead of a full rebind.
+    public void refreshItemBackgrounds() {
+        notifyItemRangeChanged(0, getCurrentList().size(), BACKGROUND_UPDATE);
     }
 
     public static class BlockSelectorDetailsAdapterViewHolder extends RecyclerView.ViewHolder {
