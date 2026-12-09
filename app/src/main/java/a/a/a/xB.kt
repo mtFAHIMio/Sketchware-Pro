@@ -186,7 +186,7 @@ object xB {
         }
     }
 
-    private synchronized fun initializeSpecs(context: Context) {
+    private fun initializeSpecs(context: Context) {
         specs.clear()
 
         if (loadSpecsFromJson(context)) return
