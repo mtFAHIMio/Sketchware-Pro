@@ -5,6 +5,8 @@ import android.content.Context
 import android.content.res.Resources
 import java.util.ArrayList
 import java.util.HashMap
+import com.google.gson.Gson
+import com.google.gson.reflective.TypeToken
 import mod.agus.jcoderz.editor.event.ManageEvent
 import pro.sketchware.R
 
@@ -163,8 +165,31 @@ object xB {
         specs[eventName] = buildBlockSpec(context, "root_spec_" + lq.c(eventName), lq.b(eventName))
     }
 
-    private fun initializeSpecs(context: Context) {
+    private val blockSpecsType = object : TypeToken<List<HashMap<String, Any>>>() {}.type
+
+    private fun loadSpecsFromJson(context: Context): Boolean {
+        return try {
+            val json = context.assets.open("blocks/blocks.json").bufferedReader().use { it.readText() }
+            val blocks = Gson().fromJson(json, blockSpecsType)
+            if (blocks.isNullOrEmpty()) {
+                return false
+            }
+            for (block in blocks) {
+                val name = block["name"]?.toString()
+                if (!name.isNullOrEmpty()) {
+                    specs[name] = block["spec"]?.toString() ?: ""
+                }
+            }
+            true
+        } catch (e: Exception) {
+            false
+        }
+    }
+
+    private synchronized fun initializeSpecs(context: Context) {
         specs.clear()
+
+        if (loadSpecsFromJson(context)) return
 
         listOf(
             "initializeLogic",

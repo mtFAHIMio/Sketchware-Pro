@@ -27,6 +27,7 @@ public class ExtraBlockFile {
             ".sketchware/resources/block/My Block/palette.json");
 
     public static ArrayList<HashMap<String, Object>> buildInBlocks = new ArrayList<>();
+    private static ArrayList<HashMap<String, Object>> cachedBuiltInBlocks;
 
     public static ArrayList<HashMap<String, Object>> getExtraBlockData() {
         ArrayList<HashMap<String, Object>> extraBlocks = new Gson().fromJson(getExtraBlockFile(), Helper.TYPE_MAP_LIST);
@@ -38,20 +39,34 @@ public class ExtraBlockFile {
         return extraBlocks;
     }
 
-    private static void loadBuiltInBlocks(ArrayList<HashMap<String, Object>> target) {
+    public static void prewarmBuiltInBlocks() {
+        loadBuiltInBlocks(new ArrayList<>());
+    }
+
+    private static synchronized void loadBuiltInBlocks(ArrayList<HashMap<String, Object>> target) {
+        if (cachedBuiltInBlocks != null) {
+            target.addAll(cachedBuiltInBlocks);
+            return;
+        }
+        ArrayList<HashMap<String, Object>> blocks = new ArrayList<>();
+        boolean loaded = false;
         Context context = SketchApplication.getContext();
         if (context != null) {
             try (InputStream input = context.getAssets().open(BUILT_IN_BLOCKS_ASSET)) {
-                ArrayList<HashMap<String, Object>> blocks = new Gson().fromJson(
+                ArrayList<HashMap<String, Object>> parsed = new Gson().fromJson(
                         new String(input.readAllBytes(), StandardCharsets.UTF_8), Helper.TYPE_MAP_LIST);
-                if (blocks != null) {
-                    target.addAll(blocks);
-                    return;
+                if (parsed != null) {
+                    blocks.addAll(parsed);
+                    loaded = true;
                 }
             } catch (IOException ignored) {
             }
         }
-        BlocksHandler.builtInBlocks(target);
+        if (!loaded) {
+            BlocksHandler.builtInBlocks(blocks);
+        }
+        cachedBuiltInBlocks = blocks;
+        target.addAll(blocks);
     }
 
     /**

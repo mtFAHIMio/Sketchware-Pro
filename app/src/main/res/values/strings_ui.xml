@@ -583,4 +583,18 @@
     <string name="widgets_creator_select_json_widgets_files">Select .json widgets files</string>
     <string name="widgets_creator_widget_missing_keys">Missing required keys for widget: %1$s</string>
     <string name="xmlcommand_reference_value">Reference: %1$s</string>
+<string name="block_move_to_bin" translatable="false">Move to recycle bin</string>
+<string name="block_category_component_func" translatable="false">Component</string>
+<string name="block_category_control" translatable="false">Control</string>
+<string name="block_category_file" translatable="false">File</string>
+<string name="block_category_list" translatable="false">List</string>
+<string name="block_category_math" translatable="false">Math</string>
+<string name="block_category_moreblock" translatable="false">More Block</string>
+<string name="block_category_operator" translatable="false">Operator</string>
+<string name="block_category_var" translatable="false">Variable</string>
+<string name="block_category_view_func" translatable="false">View</string>
+<string name="root_spec_common_define" translatable="false">Define</string>
+<string name="root_spec_common_when" translatable="false">When</string>
+<string name="block_add_list_int_head" translatable="false">add</string>
+    <string name="block_calendar_add_body_2" translatable="false">value</string>
 </resources>

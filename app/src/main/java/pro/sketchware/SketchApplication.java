@@ -92,5 +92,12 @@ public class SketchApplication extends Application {
                 Log.e("FileUtil", "Startup storage sweep failed", t);
             }
         }).start();
+        new Thread(() -> {
+            try {
+                dev.aldi.sayuti.block.ExtraBlockFile.prewarmBuiltInBlocks();
+                a.a.a.xB.b().a(getApplicationContext(), "setVarBoolean");
+            } catch (Throwable ignored) {
+            }
+        }, "blocks-prewarm").start();
     }
 }
