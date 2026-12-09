@@ -1301,7 +1301,7 @@
   "palette": 8,
   "spec": "%m.listview getCheckedPositions to %m.listInt",
   "code": "%2$s = SketchwareUtil.getCheckedItemPositionsToArray(%1$s);",
-  "codeDeprecation": "getCheckedItemPositionsToArray(%1$s)"
+  "codeDeprecation": "%2$s = getCheckedItemPositionsToArray(%1$s);"
  },
  {
   "name": "listGetCheckedCount",
