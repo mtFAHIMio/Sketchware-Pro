@@ -6,7 +6,7 @@ import android.content.res.Resources
 import java.util.ArrayList
 import java.util.HashMap
 import com.google.gson.Gson
-import com.google.gson.reflective.TypeToken
+import com.google.gson.reflect.TypeToken
 import mod.agus.jcoderz.editor.event.ManageEvent
 import pro.sketchware.R
 
@@ -170,8 +170,8 @@ object xB {
     private fun loadSpecsFromJson(context: Context): Boolean {
         return try {
             val json = context.assets.open("blocks/blocks.json").bufferedReader().use { it.readText() }
-            val blocks = Gson().fromJson(json, blockSpecsType)
-            if (blocks.isNullOrEmpty()) {
+            val blocks: List<HashMap<String, Any>>? = Gson().fromJson(json, blockSpecsType)
+            if (blocks == null || blocks.isEmpty()) {
                 return false
             }
             for (block in blocks) {
