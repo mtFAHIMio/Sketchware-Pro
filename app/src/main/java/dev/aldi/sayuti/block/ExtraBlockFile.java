@@ -13,7 +13,6 @@ import java.util.ArrayList;
 import java.util.HashMap;
 
 import mod.hey.studios.util.Helper;
-import mod.hilal.saif.blocks.BlocksHandler;
 import pro.sketchware.SketchApplication;
 import pro.sketchware.utility.FileUtil;
 
@@ -49,7 +48,6 @@ public class ExtraBlockFile {
             return;
         }
         ArrayList<HashMap<String, Object>> blocks = new ArrayList<>();
-        boolean loaded = false;
         Context context = SketchApplication.getContext();
         if (context != null) {
             try (InputStream input = context.getAssets().open(BUILT_IN_BLOCKS_ASSET)) {
@@ -57,13 +55,9 @@ public class ExtraBlockFile {
                         new String(input.readAllBytes(), StandardCharsets.UTF_8), Helper.TYPE_MAP_LIST);
                 if (parsed != null) {
                     blocks.addAll(parsed);
-                    loaded = true;
                 }
             } catch (IOException ignored) {
             }
-        }
-        if (!loaded) {
-            BlocksHandler.builtInBlocks(blocks);
         }
         cachedBuiltInBlocks = blocks;
         target.addAll(blocks);
