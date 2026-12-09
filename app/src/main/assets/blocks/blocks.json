@@ -7,8 +7,7 @@
   "palette": 0,
   "spec": "When %m.view clicked",
   "code": "%1$s.setOnClickListener(new View.OnClickListener() { @Override public void onClick(View _view) { %sub } });",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "codeLambda": "%1$s.setOnClickListener(_view -> { %sub });"
  },
  {
   "name": "setVarBoolean",
@@ -17,9 +16,7 @@
   "color": "#ee7d16",
   "palette": 0,
   "spec": "set %m.varBool to %b",
-  "code": "%1$s = %2$s;",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s = %2$s;"
  },
  {
   "name": "setVarInt",
@@ -28,9 +25,7 @@
   "color": "#ee7d16",
   "palette": 0,
   "spec": "set %m.varInt to %d",
-  "code": "%1$s = %2$s;",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s = %2$s;"
  },
  {
   "name": "increaseInt",
@@ -39,9 +34,7 @@
   "color": "#ee7d16",
   "palette": 0,
   "spec": "%m.varInt increase 1",
-  "code": "%1$s++;",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s++;"
  },
  {
   "name": "decreaseInt",
@@ -50,9 +43,7 @@
   "color": "#ee7d16",
   "palette": 0,
   "spec": "%m.varInt decrease 1",
-  "code": "%1$s--;",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s--;"
  },
  {
   "name": "setVarString",
@@ -61,9 +52,7 @@
   "color": "#ee7d16",
   "palette": 0,
   "spec": "set %m.varStr to %s",
-  "code": "%1$s = %2$s;",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s = %2$s;"
  },
  {
   "name": "mapCreateNew",
@@ -72,9 +61,7 @@
   "color": "#ee7d16",
   "palette": 0,
   "spec": "%m.varMap create new map",
-  "code": "%1$s = new HashMap<>();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s = new HashMap<>();"
  },
  {
   "name": "mapPut",
@@ -83,9 +70,7 @@
   "color": "#ee7d16",
   "palette": 0,
   "spec": "%m.varMap put key %s value %s",
-  "code": "%1$s.put(%2$s, %3$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.put(%2$s, %3$s);"
  },
  {
   "name": "mapGet",
@@ -94,9 +79,7 @@
   "color": "#ee7d16",
   "palette": 0,
   "spec": "%m.varMap get key %s",
-  "code": "%1$s.get(%2$s).toString()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.get(%2$s).toString()"
  },
  {
   "name": "mapContainKey",
@@ -105,9 +88,7 @@
   "color": "#ee7d16",
   "palette": 0,
   "spec": "%m.varMap contain key %s",
-  "code": "%1$s.containsKey(%2$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.containsKey(%2$s)"
  },
  {
   "name": "mapRemoveKey",
@@ -116,9 +97,7 @@
   "color": "#ee7d16",
   "palette": 0,
   "spec": "%m.varMap remove key %s",
-  "code": "%1$s.remove(%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.remove(%2$s);"
  },
  {
   "name": "mapSize",
@@ -127,9 +106,7 @@
   "color": "#ee7d16",
   "palette": 0,
   "spec": "%m.varMap size",
-  "code": "%1$s.size()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.size()"
  },
  {
   "name": "mapClear",
@@ -138,9 +115,7 @@
   "color": "#ee7d16",
   "palette": 0,
   "spec": "%m.varMap clear",
-  "code": "%1$s.clear();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.clear();"
  },
  {
   "name": "mapIsEmpty",
@@ -149,9 +124,7 @@
   "color": "#ee7d16",
   "palette": 0,
   "spec": "%m.varMap is empty",
-  "code": "%1$s.isEmpty()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.isEmpty()"
  },
  {
   "name": "mapGetAllKeys",
@@ -160,9 +133,7 @@
   "color": "#ee7d16",
   "palette": 0,
   "spec": "%m.varMap get all keys to %m.listStr",
-  "code": "SketchwareUtil.getAllKeysFromMap(%1$s, %2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "SketchwareUtil.getAllKeysFromMap(%1$s, %2$s);"
  },
  {
   "name": "addListInt",
@@ -171,9 +142,7 @@
   "color": "#cc5b22",
   "palette": 1,
   "spec": "add %d to %m.listInt",
-  "code": "%2$s.add(Double.valueOf(%1$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%2$s.add(Double.valueOf(%1$s));"
  },
  {
   "name": "insertListInt",
@@ -182,9 +151,7 @@
   "color": "#cc5b22",
   "palette": 1,
   "spec": "insert %d at %d to %m.listInt",
-  "code": "%3$s.add((int)(%2$s), Double.valueOf(%1$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%3$s.add((int)(%2$s), Double.valueOf(%1$s));"
  },
  {
   "name": "deleteList",
@@ -193,9 +160,7 @@
   "color": "#cc5b22",
   "palette": 1,
   "spec": "delete at %d of %m.list",
-  "code": "%2$s.remove((int)(%1$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%2$s.remove((int)(%1$s));"
  },
  {
   "name": "getAtListInt",
@@ -204,9 +169,7 @@
   "color": "#cc5b22",
   "palette": 1,
   "spec": "get at %d of %m.listInt",
-  "code": "%2$s.get((int)(%1$s)).doubleValue()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%2$s.get((int)(%1$s)).doubleValue()"
  },
  {
   "name": "indexListInt",
@@ -215,9 +178,7 @@
   "color": "#cc5b22",
   "palette": 1,
   "spec": "index %d in %m.listInt",
-  "code": "%2$s.indexOf(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%2$s.indexOf(%1$s)"
  },
  {
   "name": "lengthList",
@@ -226,9 +187,7 @@
   "color": "#cc5b22",
   "palette": 1,
   "spec": "length of %m.list",
-  "code": "%1$s.size()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.size()"
  },
  {
   "name": "containListInt",
@@ -237,9 +196,7 @@
   "color": "#cc5b22",
   "palette": 1,
   "spec": "%m.listInt contains %d",
-  "code": "%1$s.contains(%2$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.contains(%2$s)"
  },
  {
   "name": "clearList",
@@ -248,9 +205,7 @@
   "color": "#cc5b22",
   "palette": 1,
   "spec": "clear %m.list",
-  "code": "%1$s.clear();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.clear();"
  },
  {
   "name": "addListStr",
@@ -259,9 +214,7 @@
   "color": "#cc5b22",
   "palette": 1,
   "spec": "add %s to %m.listStr",
-  "code": "%2$s.add(%1$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%2$s.add(%1$s);"
  },
  {
   "name": "insertListStr",
@@ -270,9 +223,7 @@
   "color": "#cc5b22",
   "palette": 1,
   "spec": "insert %s at %d to %m.listStr",
-  "code": "%3$s.add((int)(%2$s), %1$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%3$s.add((int)(%2$s), %1$s);"
  },
  {
   "name": "getAtListStr",
@@ -281,9 +232,7 @@
   "color": "#cc5b22",
   "palette": 1,
   "spec": "get at %d of %m.listStr",
-  "code": "%2$s.get((int)(%1$s))",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%2$s.get((int)(%1$s))"
  },
  {
   "name": "indexListStr",
@@ -292,9 +241,7 @@
   "color": "#cc5b22",
   "palette": 1,
   "spec": "index %s in %m.listStr",
-  "code": "%2$s.indexOf(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%2$s.indexOf(%1$s)"
  },
  {
   "name": "containListStr",
@@ -303,9 +250,7 @@
   "color": "#cc5b22",
   "palette": 1,
   "spec": "%m.listStr contains %s",
-  "code": "%1$s.contains(%2$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.contains(%2$s)"
  },
  {
   "name": "addListMap",
@@ -314,9 +259,7 @@
   "color": "#cc5b22",
   "palette": 1,
   "spec": "add key %s value %s to %m.listMap",
-  "code": "{ HashMap<String, Object> _item = new HashMap<>(); _item.put(%1$s, %2$s); %3$s.add(_item); }",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "{ HashMap<String, Object> _item = new HashMap<>(); _item.put(%1$s, %2$s); %3$s.add(_item); }"
  },
  {
   "name": "insertListMap",
@@ -325,9 +268,7 @@
   "color": "#cc5b22",
   "palette": 1,
   "spec": "insert key %s value %s at %d to %m.listMap",
-  "code": "{ HashMap<String, Object> _item = new HashMap<>(); _item.put(%1$s, %2$s); %4$s.add((int)%3$s, _item); }",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "{ HashMap<String, Object> _item = new HashMap<>(); _item.put(%1$s, %2$s); %4$s.add((int)%3$s, _item); }"
  },
  {
   "name": "getAtListMap",
@@ -336,9 +277,7 @@
   "color": "#cc5b22",
   "palette": 1,
   "spec": "get value at %d key %s of %m.listMap",
-  "code": "%3$s.get((int)%1$s).get(%2$s).toString()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%3$s.get((int)%1$s).get(%2$s).toString()"
  },
  {
   "name": "setListMap",
@@ -347,9 +286,7 @@
   "color": "#cc5b22",
   "palette": 1,
   "spec": "set key %s value %s at %d to %m.listMap",
-  "code": "%4$s.get((int)%3$s).put(%1$s, %2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%4$s.get((int)%3$s).put(%1$s, %2$s);"
  },
  {
   "name": "containListMap",
@@ -358,9 +295,7 @@
   "color": "#cc5b22",
   "palette": 1,
   "spec": "%m.listMap contains at %d key %s",
-  "code": "%1$s.get((int)%2$s).containsKey(%3$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.get((int)%2$s).containsKey(%3$s)"
  },
  {
   "name": "addMapToList",
@@ -369,9 +304,7 @@
   "color": "#cc5b22",
   "palette": 1,
   "spec": "add %m.varMap to %m.listMap",
-  "code": "%2$s.add(%1$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%2$s.add(%1$s);"
  },
  {
   "name": "insertMapToList",
@@ -380,9 +313,7 @@
   "color": "#cc5b22",
   "palette": 1,
   "spec": "insert %m.varMap at %d to %m.listMap",
-  "code": "%3$s.add((int)%2$s, %1$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%3$s.add((int)%2$s, %1$s);"
  },
  {
   "name": "getMapInList",
@@ -391,9 +322,7 @@
   "color": "#cc5b22",
   "palette": 1,
   "spec": "get at %d of %m.listMap to %m.varMap",
-  "code": "%3$s = %2$s.get((int)%1$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%3$s = %2$s.get((int)%1$s);"
  },
  {
   "name": "repeat",
@@ -402,9 +331,7 @@
   "color": "#e1a92a",
   "palette": 2,
   "spec": "repeat %d",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "forever",
@@ -413,9 +340,7 @@
   "color": "#e1a92a",
   "palette": 2,
   "spec": "forever",
-  "code": "while(true) { %sub }",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "while(true) { %sub }"
  },
  {
   "name": "break",
@@ -424,9 +349,7 @@
   "color": "#e1a92a",
   "palette": 2,
   "spec": "stop",
-  "code": "break;",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "break;"
  },
  {
   "name": "if",
@@ -435,9 +358,7 @@
   "color": "#e1a92a",
   "palette": 2,
   "spec": "if %b then",
-  "code": "if (%1$s) { %sub }",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "if (%1$s) { %sub }"
  },
  {
   "name": "ifElse",
@@ -446,9 +367,7 @@
   "color": "#e1a92a",
   "palette": 2,
   "spec": "if %b then",
-  "code": "if (%1$s) { %ifBlock } else { %elseBlock }",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "if (%1$s) { %ifBlock } else { %elseBlock }"
  },
  {
   "name": "else",
@@ -457,9 +376,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "else",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "true",
@@ -468,9 +385,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "true",
-  "code": "true",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "true"
  },
  {
   "name": "false",
@@ -479,9 +394,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "false",
-  "code": "false",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "false"
  },
  {
   "name": "<",
@@ -490,9 +403,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "%d < %d",
-  "code": "%1$s < %2$s",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s < %2$s"
  },
  {
   "name": "=",
@@ -501,9 +412,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "%d = %d",
-  "code": "%1$s == %2$s",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s == %2$s"
  },
  {
   "name": ">",
@@ -512,9 +421,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "%d > %d",
-  "code": "%1$s > %2$s",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s > %2$s"
  },
  {
   "name": "&&",
@@ -523,9 +430,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "%b and %b",
-  "code": "%1$s && %2$s",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s && %2$s"
  },
  {
   "name": "||",
@@ -534,9 +439,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "%b or %b",
-  "code": "%1$s || %2$s",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s || %2$s"
  },
  {
   "name": "not",
@@ -545,9 +448,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "not %b",
-  "code": "!%1$s",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "!%1$s"
  },
  {
   "name": "+",
@@ -556,9 +457,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "%d + %d",
-  "code": "%1$s + %2$s",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s + %2$s"
  },
  {
   "name": "-",
@@ -567,9 +466,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "%d - %d",
-  "code": "%1$s - %2$s",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s - %2$s"
  },
  {
   "name": "*",
@@ -578,9 +475,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "%d * %d",
-  "code": "%1$s * %2$s",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s * %2$s"
  },
  {
   "name": "/",
@@ -589,9 +484,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "%d / %d",
-  "code": "%1$s / %2$s",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s / %2$s"
  },
  {
   "name": "%",
@@ -600,9 +493,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "%d % %d",
-  "code": "%1$s % %2$s",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s % %2$s"
  },
  {
   "name": "random",
@@ -612,8 +503,7 @@
   "palette": 3,
   "spec": "pick random %d to %d",
   "code": "SketchwareUtil.getRandom((int)(%1$s), (int)(%2$s))",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "codeDeprecation": "getRandom((int)(%1$s), (int)(%2$s))"
  },
  {
   "name": "stringLength",
@@ -622,9 +512,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "length of %s",
-  "code": "%1$s.length()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.length()"
  },
  {
   "name": "stringJoin",
@@ -633,9 +521,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "join %s and %s",
-  "code": "%1$s.concat(%2$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.concat(%2$s)"
  },
  {
   "name": "stringIndex",
@@ -644,9 +530,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "index %s of %s",
-  "code": "%2$s.indexOf(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%2$s.indexOf(%1$s)"
  },
  {
   "name": "stringLastIndex",
@@ -655,9 +539,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "last index %s of %s",
-  "code": "%2$s.lastIndexOf(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%2$s.lastIndexOf(%1$s)"
  },
  {
   "name": "stringSub",
@@ -666,9 +548,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "%s substring %d to %d",
-  "code": "%1$s.substring((int)(%2$s), (int)(%3$s))",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.substring((int)(%2$s), (int)(%3$s))"
  },
  {
   "name": "stringEquals",
@@ -677,9 +557,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "%s equals %s",
-  "code": "%1$s.equals(%2$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.equals(%2$s)"
  },
  {
   "name": "stringContains",
@@ -688,9 +566,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "%s contains %s",
-  "code": "%1$s.contains(%2$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.contains(%2$s)"
  },
  {
   "name": "stringReplace",
@@ -699,9 +575,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "%s replace all %s with %s",
-  "code": "%1$s.replace(%2$s, %3$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.replace(%2$s, %3$s)"
  },
  {
   "name": "stringReplaceFirst",
@@ -710,9 +584,7 @@
   "color": "#5CB721",
   "palette": -1,
   "spec": "%s replace first RegExp %s with %s",
-  "code": "%s.replaceFirst(%s, %s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.replaceFirst(%s, %s)"
  },
  {
   "name": "stringReplaceAll",
@@ -721,9 +593,7 @@
   "color": "#5CB721",
   "palette": -1,
   "spec": "%s replace all RegExp %s with %s",
-  "code": "%s.replaceAll(%s, %s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.replaceAll(%s, %s)"
  },
  {
   "name": "toNumber",
@@ -732,9 +602,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "toNumber %s",
-  "code": "Double.parseDouble(doub)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Double.parseDouble(doub)"
  },
  {
   "name": "trim",
@@ -743,9 +611,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "trim %s",
-  "code": "%1$s.trim()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.trim()"
  },
  {
   "name": "toUpperCase",
@@ -754,9 +620,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "toUpperCase %s",
-  "code": "%1$s.toUpperCase()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.toUpperCase()"
  },
  {
   "name": "toLowerCase",
@@ -765,9 +629,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "toLowerCase %s",
-  "code": "%1$s.toLowerCase()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.toLowerCase()"
  },
  {
   "name": "toString",
@@ -776,9 +638,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "toString %d without decimal",
-  "code": "String.valueOf((long)(%1$s))",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "String.valueOf((long)(%1$s))"
  },
  {
   "name": "toStringWithDecimal",
@@ -787,9 +647,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "toString %d with decimal",
-  "code": "String.valueOf(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "String.valueOf(%1$s)"
  },
  {
   "name": "toStringFormat",
@@ -798,9 +656,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "%d toDecimalFormat %s",
-  "code": "new DecimalFormat(%2$s).format(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "new DecimalFormat(%2$s).format(%1$s)"
  },
  {
   "name": "addSourceDirectly",
@@ -809,9 +665,7 @@
   "color": "#5cb722",
   "palette": -1,
   "spec": "add source directly %s.inputOnly",
-  "code": "%s",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s"
  },
  {
   "name": "mapToStr",
@@ -820,9 +674,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "%m.varMap to JSON String",
-  "code": "new Gson().toJson(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "new Gson().toJson(%1$s)"
  },
  {
   "name": "strToMap",
@@ -831,9 +683,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "JSON %s to %m.varMap",
-  "code": "%2$s = new Gson().fromJson(%1$s, new TypeToken<HashMap<String, Object>>(){}.getType());",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%2$s = new Gson().fromJson(%1$s, new TypeToken<HashMap<String, Object>>(){}.getType());"
  },
  {
   "name": "listMapToStr",
@@ -842,9 +692,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "%m.listMap to JSON String",
-  "code": "new Gson().toJson(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "new Gson().toJson(%1$s)"
  },
  {
   "name": "strToListMap",
@@ -853,9 +701,7 @@
   "color": "#5cb722",
   "palette": 3,
   "spec": "JSON %s to %m.listMap",
-  "code": "%2$s = new Gson().fromJson(%1$s, new TypeToken<ArrayList<HashMap<String, Object>>>(){}.getType());",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%2$s = new Gson().fromJson(%1$s, new TypeToken<ArrayList<HashMap<String, Object>>>(){}.getType());"
  },
  {
   "name": "mathGetDip",
@@ -865,8 +711,7 @@
   "palette": 4,
   "spec": "getDip %d",
   "code": "SketchwareUtil.getDip(getApplicationContext(), (int)(%1$s))",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "codeDeprecation": "getDip((int)(%1$s))"
  },
  {
   "name": "mathGetDisplayWidth",
@@ -876,8 +721,7 @@
   "palette": 4,
   "spec": "getDisplayWidthPixels",
   "code": "SketchwareUtil.getDisplayWidthPixels(getApplicationContext())",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "codeDeprecation": "getDisplayWidthPixels()"
  },
  {
   "name": "mathGetDisplayHeight",
@@ -887,8 +731,7 @@
   "palette": 4,
   "spec": "getDisplayHeightPixels",
   "code": "SketchwareUtil.getDisplayHeightPixels(getApplicationContext())",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "codeDeprecation": "getDisplayHeightPixels()"
  },
  {
   "name": "mathPi",
@@ -897,9 +740,7 @@
   "color": "#23b9a9",
   "palette": 4,
   "spec": "PI(π)",
-  "code": "Math.PI",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Math.PI"
  },
  {
   "name": "mathE",
@@ -908,9 +749,7 @@
   "color": "#23b9a9",
   "palette": 4,
   "spec": "E(e)",
-  "code": "Math.E",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Math.E"
  },
  {
   "name": "mathPow",
@@ -919,9 +758,7 @@
   "color": "#23b9a9",
   "palette": 4,
   "spec": "%d to the %d power",
-  "code": "Math.pow(%1$s, %2$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Math.pow(%1$s, %2$s)"
  },
  {
   "name": "mathMin",
@@ -930,9 +767,7 @@
   "color": "#23b9a9",
   "palette": 4,
   "spec": "minimum of %d and %d",
-  "code": "Math.min(%1$s, %2$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Math.min(%1$s, %2$s)"
  },
  {
   "name": "mathMax",
@@ -941,9 +776,7 @@
   "color": "#23b9a9",
   "palette": 4,
   "spec": "maximum of %d and %d",
-  "code": "Math.max(%1$s, %2$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Math.max(%1$s, %2$s)"
  },
  {
   "name": "mathSqrt",
@@ -952,9 +785,7 @@
   "color": "#23b9a9",
   "palette": 4,
   "spec": "square root of %d",
-  "code": "Math.sqrt(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Math.sqrt(%1$s)"
  },
  {
   "name": "mathAbs",
@@ -963,9 +794,7 @@
   "color": "#23b9a9",
   "palette": 4,
   "spec": "absolute value of %d",
-  "code": "Math.abs(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Math.abs(%1$s)"
  },
  {
   "name": "mathRound",
@@ -974,9 +803,7 @@
   "color": "#23b9a9",
   "palette": 4,
   "spec": "round %d",
-  "code": "Math.round(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Math.round(%1$s)"
  },
  {
   "name": "mathCeil",
@@ -985,9 +812,7 @@
   "color": "#23b9a9",
   "palette": 4,
   "spec": "ceil %d",
-  "code": "Math.ceil(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Math.ceil(%1$s)"
  },
  {
   "name": "mathFloor",
@@ -996,9 +821,7 @@
   "color": "#23b9a9",
   "palette": 4,
   "spec": "floor %d",
-  "code": "Math.floor(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Math.floor(%1$s)"
  },
  {
   "name": "mathSin",
@@ -1007,9 +830,7 @@
   "color": "#23b9a9",
   "palette": 4,
   "spec": "sin %d",
-  "code": "Math.sin(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Math.sin(%1$s)"
  },
  {
   "name": "mathCos",
@@ -1018,9 +839,7 @@
   "color": "#23b9a9",
   "palette": 4,
   "spec": "cos %d",
-  "code": "Math.cos(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Math.cos(%1$s)"
  },
  {
   "name": "mathTan",
@@ -1029,9 +848,7 @@
   "color": "#23b9a9",
   "palette": 4,
   "spec": "tan %d",
-  "code": "Math.tan(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Math.tan(%1$s)"
  },
  {
   "name": "mathAsin",
@@ -1040,9 +857,7 @@
   "color": "#23b9a9",
   "palette": 4,
   "spec": "arcsin %d",
-  "code": "Math.asin(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Math.asin(%1$s)"
  },
  {
   "name": "mathAcos",
@@ -1051,9 +866,7 @@
   "color": "#23b9a9",
   "palette": 4,
   "spec": "arccos %d",
-  "code": "Math.acos(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Math.acos(%1$s)"
  },
  {
   "name": "mathAtan",
@@ -1062,9 +875,7 @@
   "color": "#23b9a9",
   "palette": 4,
   "spec": "arctan %d",
-  "code": "Math.atan(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Math.atan(%1$s)"
  },
  {
   "name": "mathExp",
@@ -1073,9 +884,7 @@
   "color": "#23b9a9",
   "palette": 4,
   "spec": "exp %d",
-  "code": "Math.exp(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Math.exp(%1$s)"
  },
  {
   "name": "mathLog",
@@ -1084,9 +893,7 @@
   "color": "#23b9a9",
   "palette": 4,
   "spec": "ln %d",
-  "code": "Math.log(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Math.log(%1$s)"
  },
  {
   "name": "mathLog10",
@@ -1095,9 +902,7 @@
   "color": "#23b9a9",
   "palette": 4,
   "spec": "log %d",
-  "code": "Math.log10(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Math.log10(%1$s)"
  },
  {
   "name": "mathToRadian",
@@ -1106,9 +911,7 @@
   "color": "#23b9a9",
   "palette": 4,
   "spec": "Degree %d to Radian",
-  "code": "Math.toRadians(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Math.toRadians(%1$s)"
  },
  {
   "name": "mathToDegree",
@@ -1117,9 +920,7 @@
   "color": "#23b9a9",
   "palette": 4,
   "spec": "Radian %d to Degree",
-  "code": "Math.toDegrees(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Math.toDegrees(%1$s)"
  },
  {
   "name": "isDrawerOpen",
@@ -1128,9 +929,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "isDrawerOpen",
-  "code": "_drawer.isDrawerOpen(GravityCompat.START)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "_drawer.isDrawerOpen(GravityCompat.START)"
  },
  {
   "name": "openDrawer",
@@ -1139,9 +938,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "openDrawer",
-  "code": "_drawer.openDrawer(GravityCompat.START);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "_drawer.openDrawer(GravityCompat.START);"
  },
  {
   "name": "closeDrawer",
@@ -1150,9 +947,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "closeDrawer",
-  "code": "_drawer.closeDrawer(GravityCompat.START);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "_drawer.closeDrawer(GravityCompat.START);"
  },
  {
   "name": "setEnable",
@@ -1161,9 +956,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.view setEnable %b",
-  "code": "%1$s.setEnabled(%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setEnabled(%2$s);"
  },
  {
   "name": "getEnable",
@@ -1172,9 +965,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.view getEnable",
-  "code": "%1$s.isEnabled()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.isEnabled()"
  },
  {
   "name": "setVisible",
@@ -1183,9 +974,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.view setVisible %m.visible",
-  "code": "%1$s.setVisibility(View.%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setVisibility(View.%2$s);"
  },
  {
   "name": "setClickable",
@@ -1194,9 +983,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.view setClickable %b",
-  "code": "%1$s.setClickable(%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setClickable(%2$s);"
  },
  {
   "name": "setText",
@@ -1205,9 +992,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.textview setText %s",
-  "code": "%1$s.setText(%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setText(%2$s);"
  },
  {
   "name": "setTypeface",
@@ -1216,9 +1001,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.textview setTypeface %m.font with style %m.typeface",
-  "code": "%1$s.setTypeface(Typeface.createFromAsset(getAssets(),\"fonts/fontName.ttf\"), opcode);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setTypeface(Typeface.createFromAsset(getAssets(),\"fonts/fontName.ttf\"), opcode);"
  },
  {
   "name": "getText",
@@ -1227,9 +1010,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.textview getText",
-  "code": "%1$s.getText().toString()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.getText().toString()"
  },
  {
   "name": "setBgColor",
@@ -1238,9 +1019,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.view setBackgroundColor %m.color",
-  "code": "%1$s.setBackgroundColor(%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setBackgroundColor(%2$s);"
  },
  {
   "name": "setBgResource",
@@ -1249,9 +1028,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.view setBackgroundResource %m.resource_bg",
-  "code": "%1$s.setBackgroundResource(opcode);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setBackgroundResource(opcode);"
  },
  {
   "name": "setTextColor",
@@ -1260,9 +1037,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.textview setTextColor %m.color",
-  "code": "%1$s.setTextColor(%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setTextColor(%2$s);"
  },
  {
   "name": "setHint",
@@ -1271,9 +1046,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.edittext set hint text to %s",
-  "code": "%1$s.setHint(%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setHint(%2$s);"
  },
  {
   "name": "setHintTextColor",
@@ -1282,9 +1055,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.edittext set hint color to %m.color",
-  "code": "%1$s.setHintTextColor(%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setHintTextColor(%2$s);"
  },
  {
   "name": "setImage",
@@ -1293,9 +1064,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.imageview setImage %m.resource",
-  "code": "%1$s.setImageResource(R.drawable.name.toLowerCase(Locale.ROOT));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setImageResource(R.drawable.name.toLowerCase(Locale.ROOT));"
  },
  {
   "name": "setColorFilter",
@@ -1304,9 +1073,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.imageview setColorFilter %m.color",
-  "code": "%1$s.setColorFilter(%2$s, PorterDuff.Mode.MULTIPLY);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setColorFilter(%2$s, PorterDuff.Mode.MULTIPLY);"
  },
  {
   "name": "requestFocus",
@@ -1315,9 +1082,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.view request focus",
-  "code": "%1$s.requestFocus();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.requestFocus();"
  },
  {
   "name": "setRotate",
@@ -1326,9 +1091,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.view setRotation %d",
-  "code": "%1$s.setRotation((float)(%2$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setRotation((float)(%2$s));"
  },
  {
   "name": "getRotate",
@@ -1337,9 +1100,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.view getRotation",
-  "code": "%1$s.getRotation()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.getRotation()"
  },
  {
   "name": "setAlpha",
@@ -1348,9 +1109,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.view setAlpha %d",
-  "code": "%1$s.setAlpha((float)(%2$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setAlpha((float)(%2$s));"
  },
  {
   "name": "getAlpha",
@@ -1359,9 +1118,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.view getAlpha",
-  "code": "%1$s.getAlpha()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.getAlpha()"
  },
  {
   "name": "setTranslationX",
@@ -1370,9 +1127,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.view setTranslationX %d",
-  "code": "%1$s.setTranslationX((float)(%2$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setTranslationX((float)(%2$s));"
  },
  {
   "name": "getTranslationX",
@@ -1381,9 +1136,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.view getTranslationX",
-  "code": "%1$s.getTranslationX()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.getTranslationX()"
  },
  {
   "name": "setTranslationY",
@@ -1392,9 +1145,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.view setTranslationY %d",
-  "code": "%1$s.setTranslationY((float)(%2$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setTranslationY((float)(%2$s));"
  },
  {
   "name": "getTranslationY",
@@ -1403,9 +1154,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.view getTranslationY",
-  "code": "%1$s.getTranslationY()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.getTranslationY()"
  },
  {
   "name": "setScaleX",
@@ -1414,9 +1163,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.view setScaleX %d",
-  "code": "%1$s.setScaleX((float)(%2$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setScaleX((float)(%2$s));"
  },
  {
   "name": "getScaleX",
@@ -1425,9 +1172,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.view getScaleX",
-  "code": "%1$s.getScaleX()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.getScaleX()"
  },
  {
   "name": "setScaleY",
@@ -1436,9 +1181,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.view setScaleY %d",
-  "code": "%1$s.setScaleY((float)(%2$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setScaleY((float)(%2$s));"
  },
  {
   "name": "getScaleY",
@@ -1447,9 +1190,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.view getScaleY",
-  "code": "%1$s.getScaleY()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.getScaleY()"
  },
  {
   "name": "getLocationX",
@@ -1459,8 +1200,7 @@
   "palette": 8,
   "spec": "%m.view getLocationX",
   "code": "SketchwareUtil.getLocationX(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "codeDeprecation": "getLocationX(%1$s)"
  },
  {
   "name": "getLocationY",
@@ -1470,8 +1210,7 @@
   "palette": 8,
   "spec": "%m.view getLocationY",
   "code": "SketchwareUtil.getLocationY(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "codeDeprecation": "getLocationY(%1$s)"
  },
  {
   "name": "setChecked",
@@ -1480,9 +1219,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.checkbox setChecked %b",
-  "code": "%1$s.setChecked(%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setChecked(%2$s);"
  },
  {
   "name": "getChecked",
@@ -1491,9 +1228,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.checkbox getChecked",
-  "code": "%1$s.isChecked()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.isChecked()"
  },
  {
   "name": "setThumbResource",
@@ -1502,9 +1237,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.switch setThumbResource %m.resource",
-  "code": "%1$s.setThumbResource(R.drawable.name.toLowerCase(Locale.ROOT))",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setThumbResource(R.drawable.name.toLowerCase(Locale.ROOT))"
  },
  {
   "name": "setTrackResource",
@@ -1513,9 +1246,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.switch setTrackResource %m.resource",
-  "code": "%1$s.setTrackResource(R.drawable.name.toLowerCase(Locale.ROOT))",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setTrackResource(R.drawable.name.toLowerCase(Locale.ROOT))"
  },
  {
   "name": "listSetData",
@@ -1524,9 +1255,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.listview setListViewData %m.listStr",
-  "code": "%1$s.setAdapter(new ArrayAdapter<String>(getBaseContext(), android.R.layout.simple_list_item_1, %2$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setAdapter(new ArrayAdapter<String>(getBaseContext(), android.R.layout.simple_list_item_1, %2$s));"
  },
  {
   "name": "listSetCustomViewData",
@@ -1535,9 +1264,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.listview setListCustomViewData %m.listMap",
-  "code": "param.setAdapter(new Lx.a(paramAdapter, isViewBindingEnabled)(%2$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "param.setAdapter(new Lx.a(paramAdapter, isViewBindingEnabled)(%2$s));"
  },
  {
   "name": "listRefresh",
@@ -1546,9 +1273,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.listview refreshData",
-  "code": "((BaseAdapter)%1$s.getAdapter()).notifyDataSetChanged();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "((BaseAdapter)%1$s.getAdapter()).notifyDataSetChanged();"
  },
  {
   "name": "listSetItemChecked",
@@ -1557,9 +1282,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.listview setItemChecked pos %d value %b",
-  "code": "%1$s.setItemChecked((int)(%2$s), %3$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setItemChecked((int)(%2$s), %3$s);"
  },
  {
   "name": "listGetCheckedPosition",
@@ -1568,9 +1291,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.listview getCheckedPosition",
-  "code": "%1$s.getCheckedItemPosition()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.getCheckedItemPosition()"
  },
  {
   "name": "listGetCheckedPositions",
@@ -1579,9 +1300,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.listview getCheckedPositions to %m.listInt",
-  "code": "%2$s = SketchwareUtil.getCheckedItemPositionsToArray(%1$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%2$s = SketchwareUtil.getCheckedItemPositionsToArray(%1$s);"
  },
  {
   "name": "listGetCheckedCount",
@@ -1590,9 +1309,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.listview getCheckedCount",
-  "code": "%1$s.getCheckedItemCount()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.getCheckedItemCount()"
  },
  {
   "name": "listSmoothScrollTo",
@@ -1601,9 +1318,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.listview smoothScrollToPosition %d",
-  "code": "%1$s.smoothScrollToPosition((int)(%2$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.smoothScrollToPosition((int)(%2$s));"
  },
  {
   "name": "spnSetData",
@@ -1612,9 +1327,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.spinner setSpinnerData %m.listStr",
-  "code": "%1$s.setAdapter(new ArrayAdapter<String>(getBaseContext(), android.R.layout.simple_spinner_dropdown_item, %2$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setAdapter(new ArrayAdapter<String>(getBaseContext(), android.R.layout.simple_spinner_dropdown_item, %2$s));"
  },
  {
   "name": "spnRefresh",
@@ -1623,9 +1336,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.spinner refreshData",
-  "code": "((ArrayAdapter)%1$s.getAdapter()).notifyDataSetChanged();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "((ArrayAdapter)%1$s.getAdapter()).notifyDataSetChanged();"
  },
  {
   "name": "spnSetSelection",
@@ -1634,9 +1345,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.spinner setSelection %d",
-  "code": "%1$s.setSelection((int)(%2$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setSelection((int)(%2$s));"
  },
  {
   "name": "spnGetSelection",
@@ -1645,9 +1354,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.spinner getSelection",
-  "code": "%1$s.getSelectedItemPosition()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.getSelectedItemPosition()"
  },
  {
   "name": "webViewLoadUrl",
@@ -1656,9 +1363,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.webview loadUrl %s.url",
-  "code": "%1$s.loadUrl(%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.loadUrl(%2$s);"
  },
  {
   "name": "webViewGetUrl",
@@ -1667,9 +1372,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.webview getUrl",
-  "code": "%1$s.getUrl()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.getUrl()"
  },
  {
   "name": "webViewSetCacheMode",
@@ -1678,9 +1381,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.webview setCacheMode %m.cacheMode",
-  "code": "%1$s.getSettings().setCacheMode(WebSettings.%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.getSettings().setCacheMode(WebSettings.%2$s);"
  },
  {
   "name": "webViewCanGoBack",
@@ -1689,9 +1390,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.webview canGoBack",
-  "code": "%1$s.canGoBack()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.canGoBack()"
  },
  {
   "name": "webViewCanGoForward",
@@ -1700,9 +1399,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.webview canGoForward",
-  "code": "%1$s.canGoForward()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.canGoForward()"
  },
  {
   "name": "webViewGoBack",
@@ -1711,9 +1408,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.webview goBack",
-  "code": "%1$s.goBack();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.goBack();"
  },
  {
   "name": "webViewGoForward",
@@ -1722,9 +1417,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.webview goForward",
-  "code": "%1$s.goForward();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.goForward();"
  },
  {
   "name": "webViewClearCache",
@@ -1733,9 +1426,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.webview clearCache",
-  "code": "%1$s.clearCache(true);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.clearCache(true);"
  },
  {
   "name": "webViewClearHistory",
@@ -1744,9 +1435,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.webview clearHistory",
-  "code": "%1$s.clearHistory();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.clearHistory();"
  },
  {
   "name": "webViewStopLoading",
@@ -1755,9 +1444,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.webview stopLoading",
-  "code": "%1$s.stopLoading();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.stopLoading();"
  },
  {
   "name": "webViewZoomIn",
@@ -1766,9 +1453,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.webview zoomIn",
-  "code": "%1$s.zoomIn();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.zoomIn();"
  },
  {
   "name": "webViewZoomOut",
@@ -1777,9 +1462,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.webview zoomOut",
-  "code": "%1$s.zoomOut();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.zoomOut();"
  },
  {
   "name": "calendarViewGetDate",
@@ -1788,9 +1471,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.calendarview getDate(ms)",
-  "code": "%1$s.getDate()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.getDate()"
  },
  {
   "name": "calendarViewSetDate",
@@ -1799,9 +1480,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.calendarview setDate %d ms",
-  "code": "%1$s.setDate((long)(%2$s), true, true);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setDate((long)(%2$s), true, true);"
  },
  {
   "name": "calendarViewSetMinDate",
@@ -1810,9 +1489,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.calendarview setMinDate %d ms",
-  "code": "%1$s.setMinDate((long)(%2$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setMinDate((long)(%2$s));"
  },
  {
   "name": "calnedarViewSetMaxDate",
@@ -1821,9 +1498,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.calendarview setMaxDate %d ms",
-  "code": "%1$s.setMaxDate((long)(%2$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setMaxDate((long)(%2$s));"
  },
  {
   "name": "adViewLoadAd",
@@ -1832,9 +1507,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.adview load",
-  "code": "%1$s.loadAd(new AdRequest.Builder()buildConfig.t.stream().map(device -> \".addTestDevice(\"\" + device + \"\") \").collect(Collectors.joining()).build());",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.loadAd(new AdRequest.Builder()buildConfig.t.stream().map(device -> \".addTestDevice(\"\" + device + \"\") \").collect(Collectors.joining()).build());"
  },
  {
   "name": "mapViewSetMapType",
@@ -1843,9 +1516,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.mapview set Map type %m.mapType",
-  "code": "_%1$s_controller.setMapType(GoogleMap.%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "_%1$s_controller.setMapType(GoogleMap.%2$s);"
  },
  {
   "name": "mapViewMoveCamera",
@@ -1854,9 +1525,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.mapview move camera lat %d lng %d",
-  "code": "_%1$s_controller.moveCamera(%2$s, %3$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "_%1$s_controller.moveCamera(%2$s, %3$s);"
  },
  {
   "name": "mapViewZoomTo",
@@ -1865,9 +1534,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.mapview zoom to %d",
-  "code": "_%1$s_controller.zoomTo(%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "_%1$s_controller.zoomTo(%2$s);"
  },
  {
   "name": "mapViewZoomIn",
@@ -1876,9 +1543,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.mapview zoom in",
-  "code": "_%1$s_controller.zoomIn();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "_%1$s_controller.zoomIn();"
  },
  {
   "name": "mapViewZoomOut",
@@ -1887,9 +1552,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.mapview zoom out",
-  "code": "_%1$s_controller.zoomOut();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "_%1$s_controller.zoomOut();"
  },
  {
   "name": "mapViewAddMarker",
@@ -1898,9 +1561,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.mapview add marker id %s position lat %d lng %d",
-  "code": "_%1$s_controller.addMarker(%2$s, %3$s, %4$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "_%1$s_controller.addMarker(%2$s, %3$s, %4$s);"
  },
  {
   "name": "mapViewSetMarkerInfo",
@@ -1909,9 +1570,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.mapview marker id %s set title %s snippet %s",
-  "code": "_%1$s_controller.setMarkerInfo(%2$s, %3$s, %4$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "_%1$s_controller.setMarkerInfo(%2$s, %3$s, %4$s);"
  },
  {
   "name": "mapViewSetMarkerPosition",
@@ -1920,9 +1579,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.mapview marker id %s set position lat %d lng %d",
-  "code": "_%1$s_controller.setMarkerPosition(%2$s, %3$s, %4$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "_%1$s_controller.setMarkerPosition(%2$s, %3$s, %4$s);"
  },
  {
   "name": "mapViewSetMarkerColor",
@@ -1931,9 +1588,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.mapview marker id %s set color %m.markerColor alpha %d",
-  "code": "_%1$s_controller.setMarkerColor(%2$s, BitmapDescriptorFactory.%3$s, %4$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "_%1$s_controller.setMarkerColor(%2$s, BitmapDescriptorFactory.%3$s, %4$s);"
  },
  {
   "name": "mapViewSetMarkerIcon",
@@ -1942,9 +1597,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.mapview marker id %s set icon %m.resource",
-  "code": "_%1$s_controller.setMarkerIcon(%2$s, R.drawable.name.toLowerCase(Locale.ROOT));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "_%1$s_controller.setMarkerIcon(%2$s, R.drawable.name.toLowerCase(Locale.ROOT));"
  },
  {
   "name": "mapViewSetMarkerVisible",
@@ -1953,9 +1606,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.mapview marker id %s set visible %b",
-  "code": "_%1$s_controller.setMarkerVisible(%2$s, %3$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "_%1$s_controller.setMarkerVisible(%2$s, %3$s);"
  },
  {
   "name": "intentSetAction",
@@ -1964,9 +1615,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.intent setAction %m.intentAction",
-  "code": "%1$s.setAction((%2$s.equals(\"\"\"\") ? \"\" : \"Intent.\" + %2$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setAction((%2$s.equals(\"\"\"\") ? \"\" : \"Intent.\" + %2$s));"
  },
  {
   "name": "intentSetData",
@@ -1975,9 +1624,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.intent setData %s.intentData",
-  "code": "%1$s.setData(Uri.parse(%2$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setData(Uri.parse(%2$s));"
  },
  {
   "name": "intentSetScreen",
@@ -1986,9 +1633,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.intent setScreen %m.activity",
-  "code": "%1$s.setClass(getApplicationContext(), %2$s.class);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setClass(getApplicationContext(), %2$s.class);"
  },
  {
   "name": "intentPutExtra",
@@ -1997,9 +1642,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.intent putExtra key %s value %s",
-  "code": "%1$s.putExtra(%2$s, %3$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.putExtra(%2$s, %3$s);"
  },
  {
   "name": "intentSetFlags",
@@ -2008,9 +1651,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.intent setFlags %m.intentFlags",
-  "code": "%1$s.setFlags(\"Intent.FLAG_ACTIVITY_\" + %2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setFlags(\"Intent.FLAG_ACTIVITY_\" + %2$s);"
  },
  {
   "name": "startActivity",
@@ -2019,9 +1660,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "StartActivity %m.intent",
-  "code": "startActivity(%1$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "startActivity(%1$s);"
  },
  {
   "name": "intentGetString",
@@ -2030,9 +1669,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "Activity getExtra key %s",
-  "code": "getIntent().getStringExtra(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "getIntent().getStringExtra(%1$s)"
  },
  {
   "name": "finishActivity",
@@ -2041,9 +1678,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "Finish Activity",
-  "code": "finish();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "finish();"
  },
  {
   "name": "fileGetData",
@@ -2052,9 +1687,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.file getData key %s",
-  "code": "%1$s.getString(%2$s, \"\")",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.getString(%2$s, \"\")"
  },
  {
   "name": "fileSetData",
@@ -2063,9 +1696,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.file setData key %s value %s",
-  "code": "%1$s.edit().putString(%2$s, %3$s).commit();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.edit().putString(%2$s, %3$s).commit();"
  },
  {
   "name": "fileRemoveData",
@@ -2074,9 +1705,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.file removeData key %s",
-  "code": "%1$s.edit().remove(%2$s).commit();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.edit().remove(%2$s).commit();"
  },
  {
   "name": "calendarGetNow",
@@ -2085,9 +1714,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.calendar getNow",
-  "code": "%1$s = Calendar.getInstance();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s = Calendar.getInstance();"
  },
  {
   "name": "calendarAdd",
@@ -2096,9 +1723,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.calendar add %m.calendarField value %d",
-  "code": "%1$s.add(Calendar.%2$s, (int)(%3$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.add(Calendar.%2$s, (int)(%3$s));"
  },
  {
   "name": "calendarSet",
@@ -2107,9 +1732,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.calendar set %m.calendarField value %d",
-  "code": "%1$s.set(Calendar.%2$s, (int)(%3$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.set(Calendar.%2$s, (int)(%3$s));"
  },
  {
   "name": "calendarFormat",
@@ -2118,9 +1741,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.calendar Format %s",
-  "code": "new SimpleDateFormat((!%2$s.equals(\"\"\"\")) ? %2$s : \"\"yyyy/MM/dd hh:mm:ss\"\").format(%1$s.getTime())",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "new SimpleDateFormat((!%2$s.equals(\"\"\"\")) ? %2$s : \"\"yyyy/MM/dd hh:mm:ss\"\").format(%1$s.getTime())"
  },
  {
   "name": "calendarDiff",
@@ -2129,9 +1750,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "Difference %m.calendar - %m.calendar",
-  "code": "(long)(%1$s.getTimeInMillis() - %2$s.getTimeInMillis())",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "(long)(%1$s.getTimeInMillis() - %2$s.getTimeInMillis())"
  },
  {
   "name": "calendarGetTime",
@@ -2140,9 +1759,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.calendar getTime(ms)",
-  "code": "%1$s.getTimeInMillis()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.getTimeInMillis()"
  },
  {
   "name": "calendarSetTime",
@@ -2151,9 +1768,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.calendar setTime %d ms",
-  "code": "%1$s.setTimeInMillis((long)(%2$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setTimeInMillis((long)(%2$s));"
  },
  {
   "name": "vibratorAction",
@@ -2162,9 +1777,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.vibrator vibrate for %d ms",
-  "code": "%1$s.vibrate((long)(%2$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.vibrate((long)(%2$s));"
  },
  {
   "name": "timerAfter",
@@ -2174,8 +1787,7 @@
   "palette": 7,
   "spec": "%m.timer after %d ms",
   "code": "%1$s = new TimerTask() { @Override public void run() { runOnUiThread(new Runnable() { @Override public void run() { onRun } }); } }; _timer.schedule(%1$s, (int)(%2$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "codeLambda": "%1$s = new TimerTask() { @Override public void run() { runOnUiThread(() -> { onRun }); } }; _timer.schedule(%1$s, (int)(%2$s));"
  },
  {
   "name": "timerEvery",
@@ -2185,8 +1797,7 @@
   "palette": 7,
   "spec": "%m.timer after %d ms for every %d ms",
   "code": "%1$s = new TimerTask() { @Override public void run() { runOnUiThread(new Runnable() { @Override public void run() { onRun } }); } }; _timer.scheduleAtFixedRate(%1$s, (int)(%2$s), (int)(%3$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "codeLambda": "%1$s = new TimerTask() { @Override public void run() { runOnUiThread(() -> { onRun }); } }; _timer.scheduleAtFixedRate(%1$s, (int)(%2$s), (int)(%3$s));"
  },
  {
   "name": "timerCancel",
@@ -2195,9 +1806,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.timer cancel",
-  "code": "%1$s.cancel();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.cancel();"
  },
  {
   "name": "dialogSetTitle",
@@ -2206,9 +1815,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.dialog set title %s",
-  "code": "%1$s.setTitle(%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setTitle(%2$s);"
  },
  {
   "name": "dialogSetMessage",
@@ -2217,9 +1824,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.dialog set message %s",
-  "code": "%1$s.setMessage(%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setMessage(%2$s);"
  },
  {
   "name": "dialogOkButton",
@@ -2229,8 +1834,7 @@
   "palette": 7,
   "spec": "%m.dialog OK Button %s Clicked",
   "code": "%1$s.setPositiveButton(%2$s, new DialogInterface.OnClickListener() { @Override public void onClick(DialogInterface _dialog, int _which) { onClick } });",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "codeLambda": "%1$s.setPositiveButton(%2$s, (_dialog, _which) -> { onClick });"
  },
  {
   "name": "dialogCancelButton",
@@ -2240,8 +1844,7 @@
   "palette": 7,
   "spec": "%m.dialog Cancel Button %s Clicked",
   "code": "%1$s.setNegativeButton(%2$s, new DialogInterface.OnClickListener() { @Override public void onClick(DialogInterface _dialog, int _which) { onClick } });",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "codeLambda": "%1$s.setNegativeButton(%2$s, (_dialog, _which) -> { onClick });"
  },
  {
   "name": "dialogNeutralButton",
@@ -2251,8 +1854,7 @@
   "palette": 7,
   "spec": "%m.dialog Neutral Button %s Clicked",
   "code": "%1$s.setNeutralButton(%2$s, new DialogInterface.OnClickListener() { @Override public void onClick(DialogInterface _dialog, int _which) { onClick } });",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "codeLambda": "%1$s.setNeutralButton(%2$s, (_dialog, _which) -> { onClick });"
  },
  {
   "name": "dialogShow",
@@ -2261,9 +1863,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.dialog show",
-  "code": "%1$s.create().show();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.create().show();"
  },
  {
   "name": "dialogDismiss",
@@ -2272,9 +1872,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.dialog dismiss",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "mediaplayerCreate",
@@ -2283,9 +1881,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.mediaplayer create %m.sound",
-  "code": "%1$s = MediaPlayer.create(getApplicationContext(), R.raw.%2$s.toLowerCase(Locale.ROOT));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s = MediaPlayer.create(getApplicationContext(), R.raw.%2$s.toLowerCase(Locale.ROOT));"
  },
  {
   "name": "mediaplayerStart",
@@ -2294,9 +1890,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.mediaplayer start",
-  "code": "%1$s.start();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.start();"
  },
  {
   "name": "mediaplayerPause",
@@ -2305,9 +1899,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.mediaplayer pause",
-  "code": "%1$s.pause();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.pause();"
  },
  {
   "name": "mediaplayerSeek",
@@ -2316,9 +1908,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.mediaplayer seek to %d",
-  "code": "%1$s.seekTo((int)(%2$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.seekTo((int)(%2$s));"
  },
  {
   "name": "mediaplayerGetCurrent",
@@ -2327,9 +1917,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.mediaplayer get current duration",
-  "code": "%1$s.getCurrentPosition()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.getCurrentPosition()"
  },
  {
   "name": "mediaplayerGetDuration",
@@ -2338,9 +1926,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.mediaplayer get song duration",
-  "code": "%1$s.getDuration()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.getDuration()"
  },
  {
   "name": "mediaplayerIsPlaying",
@@ -2349,9 +1935,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.mediaplayer is playing",
-  "code": "%1$s.isPlaying()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.isPlaying()"
  },
  {
   "name": "mediaplayerSetLooping",
@@ -2360,9 +1944,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.mediaplayer set looping %b",
-  "code": "%1$s.setLooping(%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setLooping(%2$s);"
  },
  {
   "name": "mediaplayerIsLooping",
@@ -2371,9 +1953,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.mediaplayer is looping",
-  "code": "%1$s.isLooping()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.isLooping()"
  },
  {
   "name": "mediaplayerReset",
@@ -2382,9 +1962,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.mediaplayer reset",
-  "code": "%1$s.reset();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.reset();"
  },
  {
   "name": "mediaplayerRelease",
@@ -2393,9 +1971,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.mediaplayer release",
-  "code": "%1$s.release();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.release();"
  },
  {
   "name": "soundpoolCreate",
@@ -2404,9 +1980,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.soundpool create max stream count %d",
-  "code": "%1$s = new SoundPool((int)(%2$s), AudioManager.STREAM_MUSIC, 0);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s = new SoundPool((int)(%2$s), AudioManager.STREAM_MUSIC, 0);"
  },
  {
   "name": "soundpoolLoad",
@@ -2415,9 +1989,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "SoundID : %m.soundpool load %m.sound",
-  "code": "%1$s.load(getApplicationContext(), R.raw.%2$s, 1);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.load(getApplicationContext(), R.raw.%2$s, 1);"
  },
  {
   "name": "soundpoolStreamPlay",
@@ -2426,9 +1998,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "StreamID : %m.soundpool play Sound ID %d 1 + %d times",
-  "code": "%1$s.play((int)(%2$s), 1.0f, 1.0f, 1, (int)(%3$s), 1.0f);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.play((int)(%2$s), 1.0f, 1.0f, 1, (int)(%3$s), 1.0f);"
  },
  {
   "name": "soundpoolStreamStop",
@@ -2437,9 +2007,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.soundpool stop stream ID %d",
-  "code": "%1$s.stop((int)(%2$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.stop((int)(%2$s));"
  },
  {
   "name": "objectanimatorSetTarget",
@@ -2448,9 +2016,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.objectanimator set target %m.view",
-  "code": "%1$s.setTarget(%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setTarget(%2$s);"
  },
  {
   "name": "objectanimatorSetProperty",
@@ -2459,9 +2025,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.objectanimator set property %m.animatorproperty",
-  "code": "%1$s.setPropertyName(\"%2$s\");",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setPropertyName(\"%2$s\");"
  },
  {
   "name": "objectanimatorSetValue",
@@ -2470,9 +2034,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.objectanimator set value %d",
-  "code": "%1$s.setFloatValues((float)(%2$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setFloatValues((float)(%2$s));"
  },
  {
   "name": "objectanimatorSetFromTo",
@@ -2481,9 +2043,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.objectanimator set values from %d to %d",
-  "code": "%1$s.setFloatValues((float)(%2$s), (float)(%3$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setFloatValues((float)(%2$s), (float)(%3$s));"
  },
  {
   "name": "objectanimatorSetDuration",
@@ -2492,9 +2052,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.objectanimator set duration %d",
-  "code": "%1$s.setDuration((int)(%2$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setDuration((int)(%2$s));"
  },
  {
   "name": "objectanimatorSetRepeatMode",
@@ -2503,9 +2061,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.objectanimator set repeat mode %m.aniRepeatMode",
-  "code": "%1$s.setRepeatMode(ValueAnimator.%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setRepeatMode(ValueAnimator.%2$s);"
  },
  {
   "name": "objectanimatorSetRepeatCount",
@@ -2514,9 +2070,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.objectanimator set repeat count %d",
-  "code": "%1$s.setRepeatCount((int)(%2$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setRepeatCount((int)(%2$s));"
  },
  {
   "name": "objectanimatorSetInterpolator",
@@ -2525,9 +2079,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.objectanimator set interpolator %m.aniInterpolator",
-  "code": "%1$s.setInterpolator(interpolator);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setInterpolator(interpolator);"
  },
  {
   "name": "objectanimatorStart",
@@ -2536,9 +2088,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.objectanimator start",
-  "code": "%1$s.start();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.start();"
  },
  {
   "name": "objectanimatorCancel",
@@ -2547,9 +2097,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.objectanimator cancel",
-  "code": "%1$s.cancel();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.cancel();"
  },
  {
   "name": "objectanimatorIsRunning",
@@ -2558,9 +2106,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.objectanimator is running",
-  "code": "%1$s.isRunning()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.isRunning()"
  },
  {
   "name": "firebaseAdd",
@@ -2569,9 +2115,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.firebase add key %s value %m.varMap",
-  "code": "%1$s.child(%2$s).updateChildren(%3$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.child(%2$s).updateChildren(%3$s);"
  },
  {
   "name": "firebasePush",
@@ -2580,9 +2124,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.firebase push value %m.varMap",
-  "code": "%1$s.push().updateChildren(%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.push().updateChildren(%2$s);"
  },
  {
   "name": "firebaseGetPushKey",
@@ -2591,9 +2133,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.firebase push getKey",
-  "code": "%1$s.push().getKey()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.push().getKey()"
  },
  {
   "name": "firebaseDelete",
@@ -2602,9 +2142,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.firebase delete key %s",
-  "code": "%1$s.child(%2$s).removeValue();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.child(%2$s).removeValue();"
  },
  {
   "name": "firebaseGetChildren",
@@ -2613,9 +2151,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.firebase get children to %m.listMap then",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "firebaseauthCreateUser",
@@ -2624,9 +2160,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.firebaseauth createUserWith Email %s and Password %s",
-  "code": "%1$s.createUserWithEmailAndPassword(%2$s, %3$s).addOnCompleteListener(activityName.this, \"_\" + %1$s + \"_create_user_listener\");",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.createUserWithEmailAndPassword(%2$s, %3$s).addOnCompleteListener(activityName.this, \"_\" + %1$s + \"_create_user_listener\");"
  },
  {
   "name": "firebaseauthSignInUser",
@@ -2635,9 +2169,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.firebaseauth signInWith Email %s and Password %s",
-  "code": "%1$s.signInWithEmailAndPassword(%2$s, %3$s).addOnCompleteListener(activityName.this, \"_\" + %1$s + \"_sign_in_listener\");",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.signInWithEmailAndPassword(%2$s, %3$s).addOnCompleteListener(activityName.this, \"_\" + %1$s + \"_sign_in_listener\");"
  },
  {
   "name": "firebaseauthSignInAnonymously",
@@ -2646,9 +2178,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.firebaseauth signInAnonymously",
-  "code": "%1$s.signInAnonymously().addOnCompleteListener(activityName.this, \"_\" + %1$s + \"_sign_in_listener\");",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.signInAnonymously().addOnCompleteListener(activityName.this, \"_\" + %1$s + \"_sign_in_listener\");"
  },
  {
   "name": "firebaseauthIsLoggedIn",
@@ -2657,9 +2187,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "FirebaseAuth isLoggedIn",
-  "code": "(FirebaseAuth.getInstance().getCurrentUser() != null)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "(FirebaseAuth.getInstance().getCurrentUser() != null)"
  },
  {
   "name": "firebaseauthGetCurrentUser",
@@ -2668,9 +2196,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "FirebaseAuth getEmail",
-  "code": "(FirebaseAuth.getInstance().getCurrentUser() != null ? FirebaseAuth.getInstance().getCurrentUser().getEmail() : \"\")",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "(FirebaseAuth.getInstance().getCurrentUser() != null ? FirebaseAuth.getInstance().getCurrentUser().getEmail() : \"\")"
  },
  {
   "name": "firebaseauthGetUid",
@@ -2679,9 +2205,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "FirebaseAuth getUid",
-  "code": "(FirebaseAuth.getInstance().getCurrentUser() != null ? FirebaseAuth.getInstance().getCurrentUser().getUid() : \"\")",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "(FirebaseAuth.getInstance().getCurrentUser() != null ? FirebaseAuth.getInstance().getCurrentUser().getUid() : \"\")"
  },
  {
   "name": "firebaseauthResetPassword",
@@ -2690,9 +2214,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.firebaseauth send password reset email to %s",
-  "code": "%1$s.sendPasswordResetEmail(%2$s).addOnCompleteListener(\"_\" + %1$s + \"_reset_password_listener\");",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.sendPasswordResetEmail(%2$s).addOnCompleteListener(\"_\" + %1$s + \"_reset_password_listener\");"
  },
  {
   "name": "firebaseauthSignOutUser",
@@ -2701,9 +2223,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "FirebaseAuth signOut",
-  "code": "FirebaseAuth.getInstance().signOut();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "FirebaseAuth.getInstance().signOut();"
  },
  {
   "name": "firebaseStartListen",
@@ -2712,9 +2232,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.firebase start Listening",
-  "code": "%1$s.addChildEventListener(_%1$s_child_listener);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.addChildEventListener(_%1$s_child_listener);"
  },
  {
   "name": "firebaseStopListen",
@@ -2723,9 +2241,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.firebase stop Listening",
-  "code": "%1$s.removeEventListener(_%1$s_child_listener);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.removeEventListener(_%1$s_child_listener);"
  },
  {
   "name": "gyroscopeStartListen",
@@ -2734,9 +2250,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.gyroscope Sensor start",
-  "code": "%1$s.registerListener(_%1$s_sensor_listener, %1$s.getDefaultSensor(Sensor.TYPE_GAME_ROTATION_VECTOR), SensorManager.SENSOR_DELAY_NORMAL);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.registerListener(_%1$s_sensor_listener, %1$s.getDefaultSensor(Sensor.TYPE_GAME_ROTATION_VECTOR), SensorManager.SENSOR_DELAY_NORMAL);"
  },
  {
   "name": "gyroscopeStopListen",
@@ -2745,9 +2259,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.gyroscope Sensor stop",
-  "code": "%1$s.unregisterListener(_%1$s_sensor_listener);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.unregisterListener(_%1$s_sensor_listener);"
  },
  {
   "name": "interstitialadCreate",
@@ -2756,9 +2268,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.interstitialad create",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "interstitialadLoadAd",
@@ -2767,9 +2277,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.interstitialad load",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "interstitialadShow",
@@ -2778,9 +2286,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.interstitialad show",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "firebasestorageUploadFile",
@@ -2789,9 +2295,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.firebasestorage upload file path %s name as %s",
-  "code": "%1$s.child(%3$s).putFile(Uri.fromFile(new File(%2$s))).addOnFailureListener(_%1$s_failure_listener).addOnProgressListener(_%1$s_upload_progress_listener).continueWithTask(new Continuation<UploadTask.TaskSnapshot, Task<Uri>>() { @Override public Task<Uri> then(Task<UploadTask.TaskSnapshot> task) throws Exception { return %1$s.child(%3$s).getDownloadUrl(); }}).addOnCompleteListener(_%1$s_upload_success_listener);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.child(%3$s).putFile(Uri.fromFile(new File(%2$s))).addOnFailureListener(_%1$s_failure_listener).addOnProgressListener(_%1$s_upload_progress_listener).continueWithTask(new Continuation<UploadTask.TaskSnapshot, Task<Uri>>() { @Override public Task<Uri> then(Task<UploadTask.TaskSnapshot> task) throws Exception { return %1$s.child(%3$s).getDownloadUrl(); }}).addOnCompleteListener(_%1$s_upload_success_listener);"
  },
  {
   "name": "firebasestorageDownloadFile",
@@ -2800,9 +2304,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.firebasestorage download file url %s to file path %s",
-  "code": "_firebase_storage.getReferenceFromUrl(%2$s).getFile(new File(%3$s)).addOnSuccessListener(_%1$s_download_success_listener).addOnFailureListener(_%1$s_failure_listener).addOnProgressListener(_%1$s_download_progress_listener);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "_firebase_storage.getReferenceFromUrl(%2$s).getFile(new File(%3$s)).addOnSuccessListener(_%1$s_download_success_listener).addOnFailureListener(_%1$s_failure_listener).addOnProgressListener(_%1$s_download_progress_listener);"
  },
  {
   "name": "firebasestorageDelete",
@@ -2811,9 +2313,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.firebasestorage delete file url %s",
-  "code": "_firebase_storage.getReferenceFromUrl(%2$s).delete().addOnSuccessListener(_%1$s_delete_success_listener).addOnFailureListener(_%1$s_failure_listener);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "_firebase_storage.getReferenceFromUrl(%2$s).delete().addOnSuccessListener(_%1$s_delete_success_listener).addOnFailureListener(_%1$s_failure_listener);"
  },
  {
   "name": "camerastarttakepicture",
@@ -2822,9 +2322,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.camera take picture",
-  "code": "startActivityForResult(%1$s, REQ_CD_%1$s.toUpperCase(Locale.ROOT));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "startActivityForResult(%1$s, REQ_CD_%1$s.toUpperCase(Locale.ROOT));"
  },
  {
   "name": "filepickerstartpickfiles",
@@ -2833,9 +2331,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.filepicker pick files",
-  "code": "startActivityForResult(%1$s, REQ_CD_%1$s.toUpperCase(Locale.ROOT));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "startActivityForResult(%1$s, REQ_CD_%1$s.toUpperCase(Locale.ROOT));"
  },
  {
   "name": "requestnetworkSetParams",
@@ -2844,9 +2340,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.requestnetwork set params %m.varMap to request type %m.requestType",
-  "code": "%1$s.setParams(%2$s, RequestNetworkController.%3$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setParams(%2$s, RequestNetworkController.%3$s);"
  },
  {
   "name": "requestnetworkSetHeaders",
@@ -2855,9 +2349,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.requestnetwork set headers %m.varMap",
-  "code": "%1$s.setHeaders(%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setHeaders(%2$s);"
  },
  {
   "name": "requestnetworkStartRequestNetwork",
@@ -2866,9 +2358,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.requestnetwork start network request to method %m.method to url %s with tag %s",
-  "code": "%1$s.startRequestNetwork(RequestNetworkController.%2$s, %3$s, %4$s, _%1$s_request_listener);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.startRequestNetwork(RequestNetworkController.%2$s, %3$s, %4$s, _%1$s_request_listener);"
  },
  {
   "name": "fileutildelete",
@@ -2877,9 +2367,7 @@
   "color": "#a1887f",
   "palette": 5,
   "spec": "delete file path %s",
-  "code": "FileUtil.deleteFile(%1$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "FileUtil.deleteFile(%1$s);"
  },
  {
   "name": "fileutilcopy",
@@ -2888,9 +2376,7 @@
   "color": "#a1887f",
   "palette": 5,
   "spec": "copy file path %s to path %s",
-  "code": "FileUtil.copyFile(%1$s, %2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "FileUtil.copyFile(%1$s, %2$s);"
  },
  {
   "name": "fileutilwrite",
@@ -2899,9 +2385,7 @@
   "color": "#a1887f",
   "palette": 5,
   "spec": "write String %s to file path %s",
-  "code": "FileUtil.writeFile(%2$s, %1$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "FileUtil.writeFile(%2$s, %1$s);"
  },
  {
   "name": "fileutilread",
@@ -2910,9 +2394,7 @@
   "color": "#a1887f",
   "palette": 5,
   "spec": "read file path %s",
-  "code": "FileUtil.readFile(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "FileUtil.readFile(%1$s)"
  },
  {
   "name": "fileutilmove",
@@ -2921,9 +2403,7 @@
   "color": "#a1887f",
   "palette": 5,
   "spec": "move file path %s to path %s",
-  "code": "FileUtil.moveFile(%1$s, %2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "FileUtil.moveFile(%1$s, %2$s);"
  },
  {
   "name": "fileutilisexist",
@@ -2932,9 +2412,7 @@
   "color": "#a1887f",
   "palette": 5,
   "spec": "is exist file path %s",
-  "code": "FileUtil.isExistFile(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "FileUtil.isExistFile(%1$s)"
  },
  {
   "name": "fileutilmakedir",
@@ -2943,9 +2421,7 @@
   "color": "#a1887f",
   "palette": 5,
   "spec": "make directory path %s",
-  "code": "FileUtil.makeDir(%1$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "FileUtil.makeDir(%1$s);"
  },
  {
   "name": "fileutillistdir",
@@ -2954,9 +2430,7 @@
   "color": "#a1887f",
   "palette": 5,
   "spec": "file list in path %s to %m.listStr",
-  "code": "FileUtil.listDir(%1$s, %2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "FileUtil.listDir(%1$s, %2$s);"
  },
  {
   "name": "fileutilisdir",
@@ -2965,9 +2439,7 @@
   "color": "#a1887f",
   "palette": 5,
   "spec": "path %s is directory",
-  "code": "FileUtil.isDirectory(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "FileUtil.isDirectory(%1$s)"
  },
  {
   "name": "fileutilisfile",
@@ -2976,9 +2448,7 @@
   "color": "#a1887f",
   "palette": 5,
   "spec": "path %s is file",
-  "code": "FileUtil.isFile(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "FileUtil.isFile(%1$s)"
  },
  {
   "name": "fileutillength",
@@ -2987,9 +2457,7 @@
   "color": "#a1887f",
   "palette": 5,
   "spec": "get length of path %s",
-  "code": "FileUtil.getFileLength(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "FileUtil.getFileLength(%1$s)"
  },
  {
   "name": "fileutilStartsWith",
@@ -2998,9 +2466,7 @@
   "color": "#a1887f",
   "palette": 5,
   "spec": "%s starts with %s",
-  "code": "%1$s.startsWith(%2$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.startsWith(%2$s)"
  },
  {
   "name": "fileutilEndsWith",
@@ -3009,9 +2475,7 @@
   "color": "#a1887f",
   "palette": 5,
   "spec": "%s ends with %s",
-  "code": "%1$s.endsWith(%2$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.endsWith(%2$s)"
  },
  {
   "name": "fileutilGetLastSegmentPath",
@@ -3020,9 +2484,7 @@
   "color": "#a1887f",
   "palette": 5,
   "spec": "get last segment path of %s",
-  "code": "Uri.parse(%1$s).getLastPathSegment()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Uri.parse(%1$s).getLastPathSegment()"
  },
  {
   "name": "doToast",
@@ -3032,8 +2494,7 @@
   "palette": 7,
   "spec": "Toast %s",
   "code": "SketchwareUtil.showMessage(getApplicationContext(), %1$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "codeDeprecation": "showMessage(%1$s);"
  },
  {
   "name": "copyToClipboard",
@@ -3042,9 +2503,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "copyToClipboard %s",
-  "code": "((ClipboardManager) getSystemService(getApplicationContext().CLIPBOARD_SERVICE)).setPrimaryClip(ClipData.newPlainText(\"clipboard\", %1$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "((ClipboardManager) getSystemService(getApplicationContext().CLIPBOARD_SERVICE)).setPrimaryClip(ClipData.newPlainText(\"clipboard\", %1$s));"
  },
  {
   "name": "setTitle",
@@ -3053,9 +2512,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "Activity set title %s",
-  "code": "setTitle(%1$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "setTitle(%1$s);"
  },
  {
   "name": "seekBarGetMax",
@@ -3064,9 +2521,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.seekbar getMax",
-  "code": "%1$s.getMax()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.getMax()"
  },
  {
   "name": "seekBarGetProgress",
@@ -3075,9 +2530,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.seekbar getProgress",
-  "code": "%1$s.getProgress()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.getProgress()"
  },
  {
   "name": "seekBarSetMax",
@@ -3086,9 +2539,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.seekbar setMax %d",
-  "code": "%1$s.setMax((int)%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setMax((int)%2$s);"
  },
  {
   "name": "seekBarSetProgress",
@@ -3097,9 +2548,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.seekbar setProgress %d",
-  "code": "%1$s.setProgress((int)%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setProgress((int)%2$s);"
  },
  {
   "name": "getExternalStorageDir",
@@ -3108,9 +2557,7 @@
   "color": "#a1887f",
   "palette": 5,
   "spec": "get external storage directory",
-  "code": "FileUtil.getExternalStorageDir()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "FileUtil.getExternalStorageDir()"
  },
  {
   "name": "getPackageDataDir",
@@ -3119,9 +2566,7 @@
   "color": "#a1887f",
   "palette": 5,
   "spec": "get package data directory",
-  "code": "FileUtil.getPackageDataDir(getApplicationContext())",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "FileUtil.getPackageDataDir(getApplicationContext())"
  },
  {
   "name": "getPublicDir",
@@ -3130,9 +2575,7 @@
   "color": "#a1887f",
   "palette": 5,
   "spec": "get public directory type %m.directoryType",
-  "code": "FileUtil.getPublicDir(Environment.%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "FileUtil.getPublicDir(Environment.%1$s)"
  },
  {
   "name": "resizeBitmapFileRetainRatio",
@@ -3141,9 +2584,7 @@
   "color": "#a1887f",
   "palette": 5,
   "spec": "resize image retain ratio from path %s to path %s max size %d",
-  "code": "FileUtil.resizeBitmapFileRetainRatio(%1$s, %2$s, %3$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "FileUtil.resizeBitmapFileRetainRatio(%1$s, %2$s, %3$s);"
  },
  {
   "name": "resizeBitmapFileToSquare",
@@ -3152,9 +2593,7 @@
   "color": "#a1887f",
   "palette": 5,
   "spec": "resize image to square from path %s to path %s max size %d",
-  "code": "FileUtil.resizeBitmapFileToSquare(%1$s, %2$s, %3$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "FileUtil.resizeBitmapFileToSquare(%1$s, %2$s, %3$s);"
  },
  {
   "name": "resizeBitmapFileToCircle",
@@ -3163,9 +2602,7 @@
   "color": "#a1887f",
   "palette": 5,
   "spec": "resize image to circle from path %s to path %s",
-  "code": "FileUtil.resizeBitmapFileToCircle(%1$s, %2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "FileUtil.resizeBitmapFileToCircle(%1$s, %2$s);"
  },
  {
   "name": "resizeBitmapFileWithRoundedBorder",
@@ -3174,9 +2611,7 @@
   "color": "#a1887f",
   "palette": 5,
   "spec": "resize image rounded from path %s to path %s round pixels %d",
-  "code": "FileUtil.resizeBitmapFileWithRoundedBorder(%1$s, %2$s, %3$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "FileUtil.resizeBitmapFileWithRoundedBorder(%1$s, %2$s, %3$s);"
  },
  {
   "name": "cropBitmapFileFromCenter",
@@ -3185,9 +2620,7 @@
   "color": "#a1887f",
   "palette": 5,
   "spec": "crop image center from path %s to path %s width %d height %d",
-  "code": "FileUtil.cropBitmapFileFromCenter(%1$s, %2$s, %4$s, %3$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "FileUtil.cropBitmapFileFromCenter(%1$s, %2$s, %4$s, %3$s);"
  },
  {
   "name": "rotateBitmapFile",
@@ -3196,9 +2629,7 @@
   "color": "#a1887f",
   "palette": 5,
   "spec": "rotate image from path %s to path %s angle %d",
-  "code": "FileUtil.rotateBitmapFile(%1$s, %2$s, %3$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "FileUtil.rotateBitmapFile(%1$s, %2$s, %3$s);"
  },
  {
   "name": "scaleBitmapFile",
@@ -3207,9 +2638,7 @@
   "color": "#a1887f",
   "palette": 5,
   "spec": "scale image from path %s to path %s x %d y %d",
-  "code": "FileUtil.scaleBitmapFile(%1$s, %2$s, %3$s, %4$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "FileUtil.scaleBitmapFile(%1$s, %2$s, %3$s, %4$s);"
  },
  {
   "name": "skewBitmapFile",
@@ -3218,9 +2647,7 @@
   "color": "#a1887f",
   "palette": 5,
   "spec": "skew image from path %s to path %s x %d y %d",
-  "code": "FileUtil.skewBitmapFile(%1$s, %2$s, %3$s, %4$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "FileUtil.skewBitmapFile(%1$s, %2$s, %3$s, %4$s);"
  },
  {
   "name": "setBitmapFileColorFilter",
@@ -3229,9 +2656,7 @@
   "color": "#a1887f",
   "palette": 5,
   "spec": "set image color filter from path %s to path %s color %m.color",
-  "code": "FileUtil.setBitmapFileColorFilter(%1$s, %2$s, %3$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "FileUtil.setBitmapFileColorFilter(%1$s, %2$s, %3$s);"
  },
  {
   "name": "setBitmapFileBrightness",
@@ -3240,9 +2665,7 @@
   "color": "#a1887f",
   "palette": 5,
   "spec": "set image brightness from path %s to path %s value %d",
-  "code": "FileUtil.setBitmapFileBrightness(%1$s, %2$s, %3$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "FileUtil.setBitmapFileBrightness(%1$s, %2$s, %3$s);"
  },
  {
   "name": "setBitmapFileContrast",
@@ -3251,9 +2674,7 @@
   "color": "#a1887f",
   "palette": 5,
   "spec": "set image contrast from path %s to path %s value %d",
-  "code": "FileUtil.setBitmapFileContrast(%1$s, %2$s, %3$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "FileUtil.setBitmapFileContrast(%1$s, %2$s, %3$s);"
  },
  {
   "name": "setImageFilePath",
@@ -3262,9 +2683,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.imageview set image from file path %s",
-  "code": "%1$s.setImageBitmap(FileUtil.decodeSampleBitmapFromPath(%2$s, 1024, 1024));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setImageBitmap(FileUtil.decodeSampleBitmapFromPath(%2$s, 1024, 1024));"
  },
  {
   "name": "setImageUrl",
@@ -3273,9 +2692,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.imageview set image from url %s",
-  "code": "Glide.with(getApplicationContext()).load(Uri.parse(%2$s)).into(%1$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Glide.with(getApplicationContext()).load(Uri.parse(%2$s)).into(%1$s);"
  },
  {
   "name": "getJpegRotate",
@@ -3284,9 +2701,7 @@
   "color": "#a1887f",
   "palette": 5,
   "spec": "get jpeg rotate from file path %s",
-  "code": "FileUtil.getJpegRotate(%1$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "FileUtil.getJpegRotate(%1$s)"
  },
  {
   "name": "progressBarSetIndeterminate",
@@ -3295,9 +2710,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%m.progressbar setIndeterminate %b",
-  "code": "%1$s.setIndeterminate(%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setIndeterminate(%2$s);"
  },
  {
   "name": "textToSpeechSetPitch",
@@ -3306,9 +2719,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.texttospeech set pitch %d",
-  "code": "%1$s.setPitch((float)%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setPitch((float)%2$s);"
  },
  {
   "name": "textToSpeechSetSpeechRate",
@@ -3317,9 +2728,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.texttospeech set speech rate %d",
-  "code": "%1$s.setSpeechRate((float)%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setSpeechRate((float)%2$s);"
  },
  {
   "name": "textToSpeechSpeak",
@@ -3328,9 +2737,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.texttospeech set speak %s",
-  "code": "%1$s.speak(%2$s, TextToSpeech.QUEUE_ADD, null);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.speak(%2$s, TextToSpeech.QUEUE_ADD, null);"
  },
  {
   "name": "textToSpeechIsSpeaking",
@@ -3339,9 +2746,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.texttospeech is speaking",
-  "code": "%1$s.isSpeaking()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.isSpeaking()"
  },
  {
   "name": "textToSpeechStop",
@@ -3350,9 +2755,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.texttospeech stop",
-  "code": "%1$s.stop();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.stop();"
  },
  {
   "name": "textToSpeechShutdown",
@@ -3361,9 +2764,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.texttospeech shutdown",
-  "code": "%1$s.shutdown();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.shutdown();"
  },
  {
   "name": "speechToTextStartListening",
@@ -3372,9 +2773,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.speechtotext start listening",
-  "code": "Intent _intent = new Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH); _intent.putExtra(RecognizerIntent.EXTRA_CALLING_PACKAGE, getPackageName()); _intent.putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM); _intent.putExtra(RecognizerIntent.EXTRA_LANGUAGE, Locale.getDefault()); %1$s.startListening(_intent);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Intent _intent = new Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH); _intent.putExtra(RecognizerIntent.EXTRA_CALLING_PACKAGE, getPackageName()); _intent.putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM); _intent.putExtra(RecognizerIntent.EXTRA_LANGUAGE, Locale.getDefault()); %1$s.startListening(_intent);"
  },
  {
   "name": "speechToTextStopListening",
@@ -3383,9 +2782,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.speechtotext stop listening",
-  "code": "%1$s.stopListening();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.stopListening();"
  },
  {
   "name": "speechToTextShutdown",
@@ -3394,9 +2791,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.speechtotext shutdown",
-  "code": "%1$s.cancel(); %1$s.destroy();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.cancel(); %1$s.destroy();"
  },
  {
   "name": "bluetoothConnectReadyConnection",
@@ -3405,9 +2800,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.bluetoothconnect ready connection with tag %s",
-  "code": "%1$s.readyConnection(_%1$s_bluetooth_connection_listener, %2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.readyConnection(_%1$s_bluetooth_connection_listener, %2$s);"
  },
  {
   "name": "bluetoothConnectReadyConnectionToUuid",
@@ -3416,9 +2809,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.bluetoothconnect ready connection to uuid %s with tag %s",
-  "code": "%1$s.readyConnection(_%1$s_bluetooth_connection_listener, %2$s, %3$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.readyConnection(_%1$s_bluetooth_connection_listener, %2$s, %3$s);"
  },
  {
   "name": "bluetoothConnectStartConnection",
@@ -3427,9 +2818,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.bluetoothconnect start connection to address %s with tag %s",
-  "code": "%1$s.startConnection(_%1$s_bluetooth_connection_listener, %2$s, %3$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.startConnection(_%1$s_bluetooth_connection_listener, %2$s, %3$s);"
  },
  {
   "name": "bluetoothConnectStartConnectionToUuid",
@@ -3438,9 +2827,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.bluetoothconnect start connection to uuid %s and address %s with tag %s",
-  "code": "%1$s.startConnection(_%1$s_bluetooth_connection_listener, %2$s, %3$s, %4$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.startConnection(_%1$s_bluetooth_connection_listener, %2$s, %3$s, %4$s);"
  },
  {
   "name": "bluetoothConnectStopConnection",
@@ -3449,9 +2836,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.bluetoothconnect stop connection with tag %s",
-  "code": "%1$s.stopConnection(_%1$s_bluetooth_connection_listener, %2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.stopConnection(_%1$s_bluetooth_connection_listener, %2$s);"
  },
  {
   "name": "bluetoothConnectSendData",
@@ -3460,9 +2845,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.bluetoothconnect send data %s with tag %s",
-  "code": "%1$s.sendData(_%1$s_bluetooth_connection_listener, %2$s, %3$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.sendData(_%1$s_bluetooth_connection_listener, %2$s, %3$s);"
  },
  {
   "name": "bluetoothConnectIsBluetoothEnabled",
@@ -3471,9 +2854,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.bluetoothconnect is bluetooth enabled",
-  "code": "%1$s.isBluetoothEnabled()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.isBluetoothEnabled()"
  },
  {
   "name": "bluetoothConnectIsBluetoothActivated",
@@ -3482,9 +2863,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.bluetoothconnect is bluetooth activated",
-  "code": "%1$s.isBluetoothActivated()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.isBluetoothActivated()"
  },
  {
   "name": "bluetoothConnectActivateBluetooth",
@@ -3493,9 +2872,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.bluetoothconnect activate bluetooth",
-  "code": "%1$s.activateBluetooth();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.activateBluetooth();"
  },
  {
   "name": "bluetoothConnectGetPairedDevices",
@@ -3504,9 +2881,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.bluetoothconnect get paired devices to %m.listMap",
-  "code": "%1$s.getPairedDevices(%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.getPairedDevices(%2$s);"
  },
  {
   "name": "bluetoothConnectGetRandomUuid",
@@ -3515,9 +2890,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.bluetoothconnect get random uuid",
-  "code": "%1$s + \".getRandomUUID()\"",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s + \".getRandomUUID()\""
  },
  {
   "name": "locationManagerRequestLocationUpdates",
@@ -3526,9 +2899,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.locationmanager request location updates type %m.providerType min time %d min distance %d",
-  "code": "if (Build.VERSION.SDK_INT >= 23) { if (checkSelfPermission(Manifest.permission.ACCESS_FINE_LOCATION) == PackageManager.PERMISSION_GRANTED) {",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "if (Build.VERSION.SDK_INT >= 23) { if (checkSelfPermission(Manifest.permission.ACCESS_FINE_LOCATION) == PackageManager.PERMISSION_GRANTED) {"
  },
  {
   "name": "locationManagerRemoveUpdates",
@@ -3537,9 +2908,7 @@
   "color": "#2ca5e2",
   "palette": 7,
   "spec": "%m.locationmanager remove updates",
-  "code": "%1$s + \".removeUpdates(_\" + %1$s + \"_location_listener);\"",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s + \".removeUpdates(_\" + %1$s + \"_location_listener);\""
  },
  {
   "name": "initializeLogic",
@@ -3548,9 +2917,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "On activity create",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onBackPressed",
@@ -3559,9 +2926,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "On back button press",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onPostCreate",
@@ -3570,9 +2935,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "On activity start-up complete",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onStart",
@@ -3581,9 +2944,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "On activity becoming visible",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onStop",
@@ -3592,9 +2953,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "On activity no longer visible",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onDestroy",
@@ -3603,9 +2962,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "On activity destroyed",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onResume",
@@ -3614,9 +2971,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "On activity resume",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onPause",
@@ -3625,9 +2980,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "On activity pause",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "moreBlock",
@@ -3636,9 +2989,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onClick",
@@ -3647,9 +2998,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "clicked",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onCheckedChange",
@@ -3658,9 +3007,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "checkChanged %b.isChecked",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onItemSelected",
@@ -3669,9 +3016,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "itemSelected %d.position",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onItemClicked",
@@ -3680,9 +3025,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "itemClicked %d.position",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onItemLongClicked",
@@ -3691,9 +3034,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "itemLongClicked %d.position",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onTextChanged",
@@ -3702,9 +3043,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "textChanged %s.charSeq",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onPageStarted",
@@ -3713,9 +3052,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "pageStarted %s.url",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onPageFinished",
@@ -3724,9 +3061,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "pageFinished %s.url",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onProgressChanged",
@@ -3735,9 +3070,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "progressChanged %d.progressValue",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onStartTrackingTouch",
@@ -3746,9 +3079,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onStartTrackingTouch",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onStopTrackingTouch",
@@ -3757,9 +3088,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onStopTrackingTouch",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onAnimationStart",
@@ -3768,9 +3097,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onAnimationStart",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onAnimationEnd",
@@ -3779,9 +3106,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onAnimationEnd",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onAnimationCancel",
@@ -3790,9 +3115,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onAnimationCancel",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onBindCustomView",
@@ -3801,9 +3124,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onBindCustomView %m.listMap.data %d.position",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onDateChange",
@@ -3812,9 +3133,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onDateChange %d.year %d.month %d.day",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onChildAdded",
@@ -3823,9 +3142,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onChildAdded %s.childKey %m.varMap.childValue",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onChildChanged",
@@ -3834,9 +3151,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onChildChanged %s.childKey %m.varMap.childValue",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onChildRemoved",
@@ -3845,9 +3160,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onChildRemoved %s.childKey %m.varMap.childValue",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onCancelled",
@@ -3856,9 +3169,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onCancelled %d.errorCode %s.errorMessage",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onSensorChanged",
@@ -3867,9 +3178,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onSensorChanged %d.x %d.y %d.z",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onCreateUserComplete",
@@ -3878,9 +3187,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onCreateUserComplete %b.success %s.errorMessage",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onSignInUserComplete",
@@ -3889,9 +3196,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onSignInUserComplete %b.success %s.errorMessage",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onResetPasswordEmailSent",
@@ -3900,9 +3205,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onResetPasswordEmailSent %b.success",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onUploadProgress",
@@ -3911,9 +3214,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onUploadProgress %d.progressValue",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onDownloadProgress",
@@ -3922,9 +3223,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "%d.progressValue",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onUploadSuccess",
@@ -3933,9 +3232,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onUploadSuccess %s.downloadUrl",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onDownloadSuccess",
@@ -3944,9 +3241,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onDownloadSuccess %d.totalByteCount",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onDeleteSuccess",
@@ -3955,9 +3250,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onDeleteSuccess",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onFailure",
@@ -3966,9 +3259,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onFailure %s.message",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onPictureTaken",
@@ -3977,9 +3268,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onPictureTaken %s.filePath",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onPictureTakenCancel",
@@ -3988,9 +3277,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onPictureTakenCancel",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onFilesPicked",
@@ -3999,9 +3286,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onFilesPicked %m.listStr.filePath",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onFilesPickedCancel",
@@ -4010,9 +3295,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onFilesPickedCancel",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onAdLoaded",
@@ -4021,9 +3304,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onAdLoaded",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onAdFailedToLoad",
@@ -4032,9 +3313,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onAdFailedToLoad %d.errorCode",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onAdOpened",
@@ -4043,9 +3322,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onAdOpened",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onAdClosed",
@@ -4054,9 +3331,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onAdClosed",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onResponse",
@@ -4065,9 +3340,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onResponse %s.tag %s.response %m.varMap.responseHeaders",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onErrorResponse",
@@ -4076,9 +3349,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onErrorResponse %s.tag %s.message",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onSpeechResult",
@@ -4087,9 +3358,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onSpeechResult %s.result",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onSpeechError",
@@ -4098,9 +3367,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onSpeechError %s.errorMessage",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onConnected",
@@ -4109,9 +3376,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onConnected %s.tag %m.varMap.deviceData",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onDataReceived",
@@ -4120,9 +3385,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onDataReceived %s.tag %s.data",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onDataSent",
@@ -4131,9 +3394,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onDataSent %s.tag %s.data",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onConnectionError",
@@ -4142,9 +3403,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onConnectionError %s.tag %s.connectionState %s.errorMessage",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onConnectionStopped",
@@ -4153,9 +3412,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onConnectionStopped %s.tag",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onMapReady",
@@ -4164,9 +3421,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onMapReady",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onMarkerClicked",
@@ -4175,9 +3430,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onMarkerClicked %s.id",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "onLocationChanged",
@@ -4186,9 +3439,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "onLocationChanged %d.lat %d.lng %d.acc",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "definedFunc",
@@ -4197,9 +3448,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "",
-  "code": "moreBlock",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "moreBlock"
  },
  {
   "name": "getArg",
@@ -4208,9 +3457,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "",
-  "code": "\"_\" + %spec",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "\"_\" + %spec"
  },
  {
   "name": "getVar",
@@ -4219,9 +3466,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "",
-  "code": "%spec",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%spec"
  },
  {
   "name": "getResStr",
@@ -4230,9 +3475,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "",
-  "code": "\"getString(R.string.\" + %spec + \")\"",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "\"getString(R.string.\" + %spec + \")\""
  },
  {
   "name": "currentTime",
@@ -4241,9 +3484,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "",
-  "code": "System.currentTimeMillis()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "System.currentTimeMillis()"
  },
  {
   "name": "fileSetFileName",
@@ -4252,9 +3493,7 @@
   "color": "#8a55d7",
   "palette": 8,
   "spec": "",
-  "code": "%1$s = getApplicationContext().getSharedPreferences(%2$s, Activity.MODE_PRIVATE);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s = getApplicationContext().getSharedPreferences(%2$s, Activity.MODE_PRIVATE);"
  },
  {
   "name": "recyclerSetCustomViewData",
@@ -4263,9 +3502,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.recyclerview setRecyclerCustomViewData %m.listMap",
-  "code": "param.setAdapter(new Lx.a(paramAdapter, isViewBindingEnabled)(%2$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "param.setAdapter(new Lx.a(paramAdapter, isViewBindingEnabled)(%2$s));"
  },
  {
   "name": "spnSetCustomViewData",
@@ -4274,9 +3511,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.spinner setSpinnerCustomViewData %m.listMap",
-  "code": "param.setAdapter(new Lx.a(paramAdapter, isViewBindingEnabled)(%2$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "param.setAdapter(new Lx.a(paramAdapter, isViewBindingEnabled)(%2$s));"
  },
  {
   "name": "pagerSetCustomViewData",
@@ -4285,9 +3520,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.viewpager setPagerCustomViewData %m.listMap",
-  "code": "param.setAdapter(new Lx.a(paramAdapter, isViewBindingEnabled)(%2$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "param.setAdapter(new Lx.a(paramAdapter, isViewBindingEnabled)(%2$s));"
  },
  {
   "name": "gridSetCustomViewData",
@@ -4296,9 +3529,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.gridview setGridCustomViewData %m.listMap",
-  "code": "param.setAdapter(new Lx.a(paramAdapter, isViewBindingEnabled)(%2$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "param.setAdapter(new Lx.a(paramAdapter, isViewBindingEnabled)(%2$s));"
  },
  {
   "name": "fabIcon",
@@ -4307,9 +3538,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "FAB set icon %m.resource",
-  "code": "\"_fab\".setImageResource(R.drawable.name);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "\"_fab\".setImageResource(R.drawable.name);"
  },
  {
   "name": "fabSize",
@@ -4318,9 +3547,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "FAB setSize %m.fabsize",
-  "code": "\"_fab\".setSize(FloatingActionButton.SIZE_%1$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "\"_fab\".setSize(FloatingActionButton.SIZE_%1$s);"
  },
  {
   "name": "fabVisibility",
@@ -4329,9 +3556,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "FAB setVisibility %m.fabvisible",
-  "code": "getCodeExtraBlock(bean, \"\"\"\")",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "getCodeExtraBlock(bean, \"\"\"\")"
  },
  {
   "name": "CommandBlockJava",
@@ -4340,9 +3565,7 @@
   "color": "#493F5A",
   "palette": 0,
   "spec": "",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "CommandBlockXML",
@@ -4351,9 +3574,7 @@
   "color": "#493F5A",
   "palette": 0,
   "spec": "",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "setRecyclerViewLayoutParams",
@@ -4362,9 +3583,7 @@
   "color": "#4A6CD4",
   "palette": 7,
   "spec": "",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "refreshingList",
@@ -4373,9 +3592,7 @@
   "color": "#4A6CD4",
   "palette": 0,
   "spec": "%m.listview invalidate views",
-  "code": "%s.invalidateViews();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.invalidateViews();"
  },
  {
   "name": "ListViewAddHeader",
@@ -4384,9 +3601,7 @@
   "color": "#4A6CD4",
   "palette": 0,
   "spec": "%m.listview add Header view %m.view data %s selectable? %b",
-  "code": "%s.addHeaderView(%s,%s,%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.addHeaderView(%s,%s,%s);"
  },
  {
   "name": "ListViewAddFooter",
@@ -4395,9 +3610,7 @@
   "color": "#4A6CD4",
   "palette": 0,
   "spec": "%m.listview add Footer view %m.view data %s selectable? %b",
-  "code": "%s.addFooterView(%s,%s,%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.addFooterView(%s,%s,%s);"
  },
  {
   "name": "listViewRemoveHeader",
@@ -4406,9 +3619,7 @@
   "color": "#4A6CD4",
   "palette": 0,
   "spec": "%m.listview remove Header %m.view",
-  "code": "%s.removeHeaderView(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.removeHeaderView(%s);"
  },
  {
   "name": "listViewRemoveFooter",
@@ -4417,9 +3628,7 @@
   "color": "#4A6CD4",
   "palette": 0,
   "spec": "%m.listview remove Footer %m.view",
-  "code": "%s.removeFooterView(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.removeFooterView(%s);"
  },
  {
   "name": "progressdialogCreate",
@@ -4428,9 +3637,7 @@
   "color": "#29A7E4",
   "palette": 7,
   "spec": "%m.progressdialog Create in %m.activity",
-  "code": "%s = new ProgressDialog(%s.this);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s = new ProgressDialog(%s.this);"
  },
  {
   "name": "listViewSetSelection",
@@ -4439,9 +3646,7 @@
   "color": "#4A6CD4",
   "palette": 7,
   "spec": "%m.listview set selection %d",
-  "code": "%s.setSelection((int)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setSelection((int)%s);"
  },
  {
   "name": "EditTextdiableSuggestion",
@@ -4450,9 +3655,7 @@
   "color": "#4A6CD4",
   "palette": 0,
   "spec": "%m.edittext disable suggestions",
-  "code": "%s.setInputType(InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setInputType(InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS);"
  },
  {
   "name": "EditTextLines",
@@ -4461,9 +3664,7 @@
   "color": "#4A6CD4",
   "palette": 0,
   "spec": "%m.edittext set lines %d",
-  "code": "%s.setLines(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setLines(%s);"
  },
  {
   "name": "EditTextSingleLine",
@@ -4472,9 +3673,7 @@
   "color": "#4A6CD4",
   "palette": 0,
   "spec": "%m.edittext singleLine? %b",
-  "code": "%s.setSingleLine(%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setSingleLine(%2$s);"
  },
  {
   "name": "EditTextShowError",
@@ -4483,9 +3682,7 @@
   "color": "#4A6CD4",
   "palette": 0,
   "spec": "%m.edittext show error %s",
-  "code": "((EditText)%s).setError(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "((EditText)%s).setError(%s);"
  },
  {
   "name": "EditTextSelectAll",
@@ -4494,9 +3691,7 @@
   "color": "#4A6CD4",
   "palette": 0,
   "spec": "%m.edittext select all text",
-  "code": "((EditText)%s).selectAll();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "((EditText)%s).selectAll();"
  },
  {
   "name": "EditTextSetSelection",
@@ -4505,9 +3700,7 @@
   "color": "#4A6CD4",
   "palette": 0,
   "spec": "%m.edittext set selection start %d end %d",
-  "code": "((EditText)%s).setSelection((int)%s, (int)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "((EditText)%s).setSelection((int)%s, (int)%s);"
  },
  {
   "name": "EditTextSetMaxLines",
@@ -4516,9 +3709,7 @@
   "color": "#4A6CD4",
   "palette": 0,
   "spec": "%m.edittext set max lines %d",
-  "code": "((EditText)%s).setMaxLines((int)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "((EditText)%s).setMaxLines((int)%s);"
  },
  {
   "name": "EdittextGetselectionStart",
@@ -4527,9 +3718,7 @@
   "color": "#4A6CD4",
   "palette": 0,
   "spec": "%m.edittext get selection start",
-  "code": "%s.getSelectionStart()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.getSelectionStart()"
  },
  {
   "name": "EdittextGetselectionEnd",
@@ -4538,9 +3727,7 @@
   "color": "#4A6CD4",
   "palette": 0,
   "spec": "%m.edittext get selection end",
-  "code": "%s.getSelectionEnd()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.getSelectionEnd()"
  },
  {
   "name": "performClick",
@@ -4549,9 +3736,7 @@
   "color": "#4A6CD4",
   "palette": 0,
   "spec": "%m.view performClick",
-  "code": "%s.performClick();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.performClick();"
  },
  {
   "name": "AsyncTaskExecute",
@@ -4560,9 +3745,7 @@
   "color": "#29A7E4",
   "palette": 7,
   "spec": "%m.asynctask execute message %s",
-  "code": "new %s().execute(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "new %s().execute(%s);"
  },
  {
   "name": "AsyncTaskPublishProgress",
@@ -4571,9 +3754,7 @@
   "color": "#29A7E4",
   "palette": 7,
   "spec": "publish progress %d",
-  "code": "publishProgress((int)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "publishProgress((int)%s);"
  },
  {
   "name": "progressdialogSetCanceledOutside",
@@ -4582,9 +3763,7 @@
   "color": "#29A7E4",
   "palette": 7,
   "spec": "%m.progressdialog setCancelableWhenTouchOutside %b",
-  "code": "%s.setCanceledOnTouchOutside(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setCanceledOnTouchOutside(%s);"
  },
  {
   "name": "datePickerDialogShow",
@@ -4593,9 +3772,7 @@
   "color": "#2CA5E2",
   "palette": -1,
   "spec": "DatePickerDialog show",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "timePickerDialogShow",
@@ -4604,9 +3781,7 @@
   "color": "#2CA5E2",
   "palette": -1,
   "spec": "%m.timepickerdialog show",
-  "code": "%s.show();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.show();"
  },
  {
   "name": "imageCrop",
@@ -4615,9 +3790,7 @@
   "color": "#2CA5E2",
   "palette": -1,
   "spec": "CropImageView fromFilePath %s RequestCode %d",
-  "code": "SketchwareUtil.CropImage(this, %s, (int) %s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "SketchwareUtil.CropImage(this, %s, (int) %s);"
  },
  {
   "name": "isConnected",
@@ -4626,9 +3799,7 @@
   "color": "#2CA5E2",
   "palette": -1,
   "spec": "isConnected",
-  "code": "SketchwareUtil.isConnected(getApplicationContext())",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "SketchwareUtil.isConnected(getApplicationContext())"
  },
  {
   "name": "customImport",
@@ -4637,9 +3808,7 @@
   "color": "#EE7D15",
   "palette": -1,
   "spec": "import %s.import",
-  "code": "import %s;",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "import %s;"
  },
  {
   "name": "customImport2",
@@ -4648,9 +3817,7 @@
   "color": "#EE7D15",
   "palette": -1,
   "spec": "import %m.import",
-  "code": "import %s;",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "import %s;"
  },
  {
   "name": "customToast",
@@ -4659,9 +3826,7 @@
   "color": "#8A55D7",
   "palette": -1,
   "spec": "",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "customToastWithIcon",
@@ -4670,9 +3835,7 @@
   "color": "#8A55D7",
   "palette": -1,
   "spec": "",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "LightStatusBar",
@@ -4681,9 +3844,7 @@
   "color": "#2CA5E2",
   "palette": -1,
   "spec": "LightStatusBar",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "hideKeyboard",
@@ -4692,9 +3853,7 @@
   "color": "#2CA5E2",
   "palette": -1,
   "spec": "Hide keyboard",
-  "code": "SketchwareUtil.hideKeyboard(getApplicationContext());",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "SketchwareUtil.hideKeyboard(getApplicationContext());"
  },
  {
   "name": "showKeyboard",
@@ -4703,9 +3862,7 @@
   "color": "#2CA5E2",
   "palette": -1,
   "spec": "Show keyboard",
-  "code": "SketchwareUtil.showKeyboard(getApplicationContext());",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "SketchwareUtil.showKeyboard(getApplicationContext());"
  },
  {
   "name": "progressdialogSetTitle",
@@ -4714,9 +3871,7 @@
   "color": "#2CA5E2",
   "palette": -1,
   "spec": "%m.progressdialog setTitle %s",
-  "code": "%s.setTitle(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setTitle(%s);"
  },
  {
   "name": "progressdialogSetMessage",
@@ -4725,9 +3880,7 @@
   "color": "#2CA5E2",
   "palette": -1,
   "spec": "%m.progressdialog setMessage %s",
-  "code": "%s.setMessage(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setMessage(%s);"
  },
  {
   "name": "progressdialogSetMax",
@@ -4736,9 +3889,7 @@
   "color": "#2CA5E2",
   "palette": -1,
   "spec": "%m.progressdialog setMax %d",
-  "code": "%s.setMax((int)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setMax((int)%s);"
  },
  {
   "name": "progressdialogSetProgress",
@@ -4747,9 +3898,7 @@
   "color": "#2CA5E2",
   "palette": -1,
   "spec": "%m.progressdialog setProgress %d",
-  "code": "%s.setProgress((int)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setProgress((int)%s);"
  },
  {
   "name": "progressdialogSetCancelable",
@@ -4758,9 +3907,7 @@
   "color": "#2CA5E2",
   "palette": -1,
   "spec": "%m.progressdialog setCancelable %b",
-  "code": "%s.setCancelable(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setCancelable(%s);"
  },
  {
   "name": "progressdialogSetCanceled",
@@ -4769,9 +3916,7 @@
   "color": "#2CA5E2",
   "palette": -1,
   "spec": "%m.progressdialog setCanceledOnTouchOutside %b",
-  "code": "%s.setCanceledOnTouchOutside(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setCanceledOnTouchOutside(%s);"
  },
  {
   "name": "progressdialogSetStyle",
@@ -4780,9 +3925,7 @@
   "color": "#2CA5E2",
   "palette": -1,
   "spec": "%m.progressdialog setProgressStyle %m.styleprogress",
-  "code": "%s.setProgressStyle(ProgressDialog.%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setProgressStyle(ProgressDialog.%s);"
  },
  {
   "name": "progressdialogDismiss",
@@ -4791,9 +3934,7 @@
   "color": "#2CA5E2",
   "palette": -1,
   "spec": "%m.progressdialog dismiss",
-  "code": "%s.dismiss();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.dismiss();"
  },
  {
   "name": "progressdialogShow",
@@ -4802,9 +3943,7 @@
   "color": "#2CA5E2",
   "palette": -1,
   "spec": "%m.progressdialog show",
-  "code": "%s.show();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.show();"
  },
  {
   "name": "startService",
@@ -4813,9 +3952,7 @@
   "color": "#2CA5E2",
   "palette": -1,
   "spec": "startService %m.activity",
-  "code": "startService(new Intent(getApplicationContext(), %s.class));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "startService(new Intent(getApplicationContext(), %s.class));"
  },
  {
   "name": "stopService",
@@ -4824,9 +3961,7 @@
   "color": "#2CA5E2",
   "palette": -1,
   "spec": "stopService %m.activity",
-  "code": "stopService(new Intent(getApplicationContext(), %s.class));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "stopService(new Intent(getApplicationContext(), %s.class));"
  },
  {
   "name": "sendBroadcast",
@@ -4835,9 +3970,7 @@
   "color": "#2CA5E2",
   "palette": -1,
   "spec": "sendBroadcast %s",
-  "code": "sendBroadcast(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "sendBroadcast(%s);"
  },
  {
   "name": "startActivityWithChooser",
@@ -4846,9 +3979,7 @@
   "color": "#2CA5E2",
   "palette": -1,
   "spec": "StartActivity %m.intent with Chooser %s",
-  "code": "startActivity(Intent.createChooser(%s, %s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "startActivity(Intent.createChooser(%s, %s));"
  },
  {
   "name": "finishAffinity",
@@ -4857,9 +3988,7 @@
   "color": "#2CA5E2",
   "palette": -1,
   "spec": "Finish Affinity",
-  "code": "finishAffinity();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "finishAffinity();"
  },
  {
   "name": "ternaryString",
@@ -4868,9 +3997,7 @@
   "color": "#E1A928",
   "palette": -1,
   "spec": "%b ? %s : %s",
-  "code": "%s ? %s : %s",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s ? %s : %s"
  },
  {
   "name": "ternaryNumber",
@@ -4879,9 +4006,7 @@
   "color": "#E1A928",
   "palette": -1,
   "spec": "%b ? %d : %d",
-  "code": "%s ? (int)%s : (int)%s",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s ? (int)%s : (int)%s"
  },
  {
   "name": "forLoopIncrease",
@@ -4890,9 +4015,7 @@
   "color": "#E1A928",
   "palette": -1,
   "spec": "for %m.varInt = %d; %b; %m.varInt++",
-  "code": "for (%s = %s; %s; %s++) {\r\n%s\r\n}",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "for (%s = %s; %s; %s++) {\r\n%s\r\n}"
  },
  {
   "name": "notifyDataSetChanged",
@@ -4901,9 +4024,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "RefreshData",
-  "code": "notifyDataSetChanged();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "notifyDataSetChanged();"
  },
  {
   "name": "getLastVisiblePosition",
@@ -4912,9 +4033,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.listview getLastVisiblePosition",
-  "code": "%s.getLastVisiblePosition()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.getLastVisiblePosition()"
  },
  {
   "name": "listscrollparam",
@@ -4923,9 +4042,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.listscrollparam",
-  "code": "ListView.%s",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "ListView.%s"
  },
  {
   "name": "menuInflater",
@@ -4934,9 +4051,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "Menu get menu from file %m.menu",
-  "code": "getMenuInflater().inflate(R.menu.%s, menu);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "getMenuInflater().inflate(R.menu.%s, menu);"
  },
  {
   "name": "menuAddItem",
@@ -4945,9 +4060,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "Menu add id %d title %s",
-  "code": "menu.add(0, %s, 0, %s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "menu.add(0, %s, 0, %s);"
  },
  {
   "name": "menuAddMenuItem",
@@ -4956,9 +4069,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "menuAddSubmenu",
@@ -4967,9 +4078,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "Menu add %m.submenu title %s;",
-  "code": "SubMenu %s = menu.addSubMenu(%s);\r\n%s",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "SubMenu %s = menu.addSubMenu(%s);\r\n%s"
  },
  {
   "name": "submenuAddItem",
@@ -4978,9 +4087,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.submenu add id %d title %s",
-  "code": "%s.add(0, %s, 0, %s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.add(0, %s, 0, %s);"
  },
  {
   "name": "getAssetFile",
@@ -4989,9 +4096,7 @@
   "color": "#A1887F",
   "palette": -1,
   "spec": "%m.inputstream getFileFromAsset path %s",
-  "code": "java.io.InputStream %s = getAssets().open(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "java.io.InputStream %s = getAssets().open(%s);"
  },
  {
   "name": "renameFile",
@@ -5000,9 +4105,7 @@
   "color": "#A1887F",
   "palette": -1,
   "spec": "rename file path %s to %s",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "copyAssetFile",
@@ -5011,9 +4114,7 @@
   "color": "#A1887F",
   "palette": -1,
   "spec": "%m.inputstream to String",
-  "code": "SketchwareUtil.copyFromInputStream(%s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "SketchwareUtil.copyFromInputStream(%s)"
  },
  {
   "name": "sortListmap",
@@ -5022,9 +4123,7 @@
   "color": "#CC5B21",
   "palette": -1,
   "spec": "sort %m.listMap key %s isNumber %b isAscending %b",
-  "code": "SketchwareUtil.sortListMap(%s, %s, %s, %s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "SketchwareUtil.sortListMap(%s, %s, %s, %s);"
  },
  {
   "name": "deleteMapFromListmap",
@@ -5033,9 +4132,7 @@
   "color": "#CC5B21",
   "palette": -1,
   "spec": "delete %m.varMap of %m.listMap",
-  "code": "%2$s.remove(%1$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%2$s.remove(%1$s);"
  },
  {
   "name": "html",
@@ -5044,9 +4141,7 @@
   "color": "#5CB721",
   "palette": -1,
   "spec": "html %s",
-  "code": "Html.fromHtml(%s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Html.fromHtml(%s)"
  },
  {
   "name": "reverse",
@@ -5055,9 +4150,7 @@
   "color": "#5CB721",
   "palette": -1,
   "spec": "reverse %s",
-  "code": "new StringBuilder(%s).reverse().toString()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "new StringBuilder(%s).reverse().toString()"
  },
  {
   "name": "toHashCode",
@@ -5066,9 +4159,7 @@
   "color": "#5CB721",
   "palette": -1,
   "spec": "toHashCode %s",
-  "code": "%s.hashCode()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.hashCode()"
  },
  {
   "name": "stringMatches",
@@ -5077,9 +4168,7 @@
   "color": "#5CB721",
   "palette": -1,
   "spec": "%s matches RegExp %s",
-  "code": "%s.matches(%s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.matches(%s)"
  },
  {
   "name": "stringSplitToList",
@@ -5088,9 +4177,7 @@
   "color": "#5CB721",
   "palette": -1,
   "spec": "split %s RegExp %s into %m.listStr",
-  "code": "%3$s = new ArrayList<String>(Arrays.asList(%1$s.split(%2$s)));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%3$s = new ArrayList<String>(Arrays.asList(%1$s.split(%2$s)));"
  },
  {
   "name": "mapContainValue",
@@ -5099,9 +4186,7 @@
   "color": "#EE7D15",
   "palette": -1,
   "spec": "%m.varMap contain value %s",
-  "code": "%s.containsValue(%s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.containsValue(%s)"
  },
  {
   "name": "getHeight",
@@ -5110,9 +4195,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.view getHeight",
-  "code": "%s.getHeight()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.getHeight()"
  },
  {
   "name": "getWidth",
@@ -5121,9 +4204,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.view getWidth",
-  "code": "%s.getWidth()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.getWidth()"
  },
  {
   "name": "removeView",
@@ -5132,9 +4213,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.view removeView %m.view",
-  "code": "%s.removeView(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.removeView(%s);"
  },
  {
   "name": "removeViews",
@@ -5143,9 +4222,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.view removeAllViews",
-  "code": "%s.removeAllViews();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.removeAllViews();"
  },
  {
   "name": "addView",
@@ -5154,9 +4231,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.view addView %m.view",
-  "code": "%s.addView(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.addView(%s);"
  },
  {
   "name": "addViews",
@@ -5165,9 +4240,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.view addView %m.view index %d",
-  "code": "%s.addView(%s, %s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.addView(%s, %s);"
  },
  {
   "name": "setGravity",
@@ -5176,9 +4249,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.view setGravity %m.gravity_v %m.gravity_h",
-  "code": "%s.setGravity(Gravity.%s | Gravity.%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setGravity(Gravity.%s | Gravity.%s);"
  },
  {
   "name": "setImageIdentifier",
@@ -5187,9 +4258,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.imageview set image by name %s",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "setImageCustomRes",
@@ -5198,9 +4267,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.imageview setImage %m.image",
-  "code": "%s.setImageResource(R.drawable.%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setImageResource(R.drawable.%s);"
  },
  {
   "name": "getRating",
@@ -5209,9 +4276,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.ratingbar getRating",
-  "code": "%s.getRating()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.getRating()"
  },
  {
   "name": "setRating",
@@ -5220,9 +4285,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.ratingbar setRating%d",
-  "code": "%s.setRating((float)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setRating((float)%s);"
  },
  {
   "name": "setNumStars",
@@ -5231,9 +4294,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.ratingbar setNumStars %d",
-  "code": "%s.setNumStars((int)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setNumStars((int)%s);"
  },
  {
   "name": "setStepSize",
@@ -5242,9 +4303,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.ratingbar setStepSize %d",
-  "code": "%s.setStepSize((float)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setStepSize((float)%s);"
  },
  {
   "name": "timepickerSetIs24Hour",
@@ -5253,9 +4312,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.timepicker setIs24Hour %b",
-  "code": "%s.setIs24HourView(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setIs24HourView(%s);"
  },
  {
   "name": "timepickerSetCurrentHour",
@@ -5264,9 +4321,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.timepicker setCurrentHour %d",
-  "code": "%s.setCurrentHour((int)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setCurrentHour((int)%s);"
  },
  {
   "name": "timepickerSetCurrentMinute",
@@ -5275,9 +4330,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.timepicker setCurrentMinute%d",
-  "code": "%s.setCurrentMinute((int)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setCurrentMinute((int)%s);"
  },
  {
   "name": "timepickerSetHour",
@@ -5286,9 +4339,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.timepicker setHour %d",
-  "code": "%s.setHour((int)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setHour((int)%s);"
  },
  {
   "name": "timepickerSetMinute",
@@ -5297,9 +4348,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.timepicker setMinute%d",
-  "code": "%s.setMinute((int)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setMinute((int)%s);"
  },
  {
   "name": "autoComSetData",
@@ -5308,9 +4357,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.actv setListData %m.listStr",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "setThreshold",
@@ -5319,9 +4366,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.mactv setThreshold %d",
-  "code": "%s.setThreshold(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setThreshold(%s);"
  },
  {
   "name": "setTokenizer",
@@ -5330,9 +4375,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.mactv CommaTokenizer",
-  "code": "%s.setTokenizer(new MultiAutoCompleteTextView.CommaTokenizer());",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setTokenizer(new MultiAutoCompleteTextView.CommaTokenizer());"
  },
  {
   "name": "multiAutoComSetData",
@@ -5341,9 +4384,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.mactv setListData %m.listStr",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "listSetSelector",
@@ -5352,9 +4393,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.listview setSelector %m.color",
-  "code": "%s.setSelector(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setSelector(%s);"
  },
  {
   "name": "gridSetNumColumns",
@@ -5363,9 +4402,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.gridview setNumColumns %d",
-  "code": "%s.setNumColumns((int)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setNumColumns((int)%s);"
  },
  {
   "name": "gridSetColumnWidth",
@@ -5374,9 +4411,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.gridview setColumnWidth %d",
-  "code": "%s.setColumnWidth((int)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setColumnWidth((int)%s);"
  },
  {
   "name": "gridSetVerticalSpacing",
@@ -5385,9 +4420,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.gridview setVerticalSpacing %d",
-  "code": "%s.setVerticalSpacing((int)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setVerticalSpacing((int)%s);"
  },
  {
   "name": "gridSetHorizontalSpacing",
@@ -5396,9 +4429,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.gridview setHorizontalSpacing %d",
-  "code": "%s.setHorizontalSpacing((int)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setHorizontalSpacing((int)%s);"
  },
  {
   "name": "gridSetStretchMode",
@@ -5407,9 +4438,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.gridview setStretchMode %m.gridstretchmode",
-  "code": "%s.setStretchMode(GridView.%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setStretchMode(GridView.%s);"
  },
  {
   "name": "videoviewSetVideoUri",
@@ -5418,9 +4447,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.videoview setVideoUri %s",
-  "code": "%s.setVideoURI(Uri.parse(%s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setVideoURI(Uri.parse(%s));"
  },
  {
   "name": "videoviewStart",
@@ -5429,9 +4456,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.videoview start",
-  "code": "%s.start();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.start();"
  },
  {
   "name": "videoviewPause",
@@ -5440,9 +4465,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.videoview pause",
-  "code": "%s.pause();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.pause();"
  },
  {
   "name": "videoviewStop",
@@ -5451,9 +4474,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.videoview stopPlayback",
-  "code": "%s.stopPlayback();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.stopPlayback();"
  },
  {
   "name": "videoviewIsPlaying",
@@ -5462,9 +4483,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.videoview isPlaying",
-  "code": "%s.isPlaying()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.isPlaying()"
  },
  {
   "name": "videoviewCanPause",
@@ -5473,9 +4492,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.videoview canPause",
-  "code": "%s.canPause()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.canPause()"
  },
  {
   "name": "videoviewCanSeekForward",
@@ -5484,9 +4501,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.videoview canSeekForward",
-  "code": "%s.canSeekForward()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.canSeekForward()"
  },
  {
   "name": "videoviewCanSeekBackward",
@@ -5495,9 +4510,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.videoview canSeekBackward",
-  "code": "%s.canSeekBackward()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.canSeekBackward()"
  },
  {
   "name": "videoviewGetDuration",
@@ -5506,9 +4519,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.videoview getDuration",
-  "code": "%s.getDuration()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.getDuration()"
  },
  {
   "name": "videoviewGetCurrentPosition",
@@ -5517,9 +4528,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.videoview getCurrentPosition",
-  "code": "%s.getCurrentPosition()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.getCurrentPosition()"
  },
  {
   "name": "listSetTranscriptMode",
@@ -5528,9 +4537,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.listview setTranscriptMode %m.transcriptmode",
-  "code": "%s.setTranscriptMode(ListView.%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setTranscriptMode(ListView.%s);"
  },
  {
   "name": "listSetStackFromBottom",
@@ -5539,9 +4546,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.listview setStackFromBottom %b",
-  "code": "%s.setStackFromBottom(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setStackFromBottom(%s);"
  },
  {
   "name": "setElevation",
@@ -5550,9 +4555,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.view setElevation %d",
-  "code": "%s.setElevation((float)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setElevation((float)%s);"
  },
  {
   "name": "setTextSize",
@@ -5561,9 +4564,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.textview setTextSize %d",
-  "code": "%s.setTextSize((int)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setTextSize((int)%s);"
  },
  {
   "name": "setColorFilterView",
@@ -5572,9 +4573,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.view setColorFilter %m.color with %m.porterduff",
-  "code": "%s.getBackground().setColorFilter(%s, PorterDuff.Mode.%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.getBackground().setColorFilter(%s, PorterDuff.Mode.%s);"
  },
  {
   "name": "setCornerRadiusView",
@@ -5583,9 +4582,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.view setCornerRadius %d color %m.color",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "setGradientBackground",
@@ -5594,9 +4591,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.view setGradientBackground %m.color and %m.color",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "setStrokeView",
@@ -5605,9 +4600,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.view setStroke %d strokeColor %m.color bgColor %m.color",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "setRadiusAndStrokeView",
@@ -5616,9 +4609,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "showSnackbar",
@@ -5627,9 +4618,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.view showSnackbar text %s actionText %s onClick",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "addTab",
@@ -5638,9 +4627,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.tablayout addTabTitle %s",
-  "code": "%1$s.addTab(%1$s.newTab().setText(%2$s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.addTab(%1$s.newTab().setText(%2$s));"
  },
  {
   "name": "setupWithViewPager",
@@ -5649,9 +4636,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.tablayout setupWithViewPager %m.viewpager",
-  "code": "%s.setupWithViewPager(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setupWithViewPager(%s);"
  },
  {
   "name": "setInlineLabel",
@@ -5660,9 +4645,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.tablayout setInlineLabel %b",
-  "code": "%s.setInlineLabel(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setInlineLabel(%s);"
  },
  {
   "name": "setTabTextColors",
@@ -5671,9 +4654,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.tablayout setTabTextColors Normal %m.color Selected %m.color",
-  "code": "%s.setTabTextColors(%s, %s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setTabTextColors(%s, %s);"
  },
  {
   "name": "setTabRippleColor",
@@ -5682,9 +4663,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.tablayout setTabRippleColor %m.color",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "setSelectedTabIndicatorColor",
@@ -5693,9 +4672,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.tablayout setSelectedTabIndicatorColor %m.color",
-  "code": "%s.setSelectedTabIndicatorColor(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setSelectedTabIndicatorColor(%s);"
  },
  {
   "name": "setSelectedTabIndicatorHeight",
@@ -5704,9 +4681,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.tablayout setSelectedTabIndicatorHeight %d",
-  "code": "%s.setSelectedTabIndicatorHeight(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setSelectedTabIndicatorHeight(%s);"
  },
  {
   "name": "returnTitle",
@@ -5715,9 +4690,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "return Title %s",
-  "code": "return %s;",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "return %s;"
  },
  {
   "name": "returnFragment",
@@ -5726,9 +4699,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "return Fragment %m.activity",
-  "code": "return new %s();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "return new %s();"
  },
  {
   "name": "bottomMenuAddItem",
@@ -5737,9 +4708,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.bottomnavigation add item id %d title %s icon %m.resource",
-  "code": "%s.getMenu().add(0, %s, 0, %s).setIcon(R.drawable.%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.getMenu().add(0, %s, 0, %s).setIcon(R.drawable.%s);"
  },
  {
   "name": "codeviewSetCode",
@@ -5748,9 +4717,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.codeview setCode %s",
-  "code": "%s.setCode(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setCode(%s);"
  },
  {
   "name": "codeviewSetTheme",
@@ -5759,9 +4726,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.codeview setTheme %m.cv_theme",
-  "code": "%s.setTheme(Theme.%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setTheme(Theme.%s);"
  },
  {
   "name": "codeviewSetLanguage",
@@ -5770,9 +4735,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.codeview setLanguage %m.cv_language",
-  "code": "%s.setLanguage(Language.%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setLanguage(Language.%s);"
  },
  {
   "name": "codeviewApply",
@@ -5781,9 +4744,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.codeview apply",
-  "code": "%s.apply();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.apply();"
  },
  {
   "name": "setBgDrawable",
@@ -5792,9 +4753,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.view setBackgroundDrawable %m.drawable",
-  "code": "%s.setBackgroundDrawable(getResources().getDrawable(R.drawable.%s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setBackgroundDrawable(getResources().getDrawable(R.drawable.%s));"
  },
  {
   "name": "setCardBackgroundColor",
@@ -5803,9 +4762,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.cardview setCardBackgroundColor %m.color",
-  "code": "%s.setCardBackgroundColor(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setCardBackgroundColor(%s);"
  },
  {
   "name": "setCardRadius",
@@ -5814,9 +4771,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.cardview setCornerRadius %d",
-  "code": "%s.setRadius((float)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setRadius((float)%s);"
  },
  {
   "name": "setCardElevation",
@@ -5825,9 +4780,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.cardview setCardElevation %d",
-  "code": "%s.setCardElevation((float)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setCardElevation((float)%s);"
  },
  {
   "name": "setPreventCornerOverlap",
@@ -5836,9 +4789,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.cardview setPreventCornerOverlap %b",
-  "code": "%s.setPreventCornerOverlap(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setPreventCornerOverlap(%s);"
  },
  {
   "name": "setUseCompatPadding",
@@ -5847,9 +4798,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.cardview setUseCompatPadding %b",
-  "code": "%s.setUseCompatPadding(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setUseCompatPadding(%s);"
  },
  {
   "name": "lottieSetAnimationFromAsset",
@@ -5858,9 +4807,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.lottie setAnimationFromAsset %s",
-  "code": "%s.setAnimation(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setAnimation(%s);"
  },
  {
   "name": "lottieSetAnimationFromJson",
@@ -5869,9 +4816,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.lottie setAnimationFromJson %s",
-  "code": "%s.setAnimationFromJson(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setAnimationFromJson(%s);"
  },
  {
   "name": "lottieSetAnimationFromUrl",
@@ -5880,9 +4825,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.lottie setAnimationFromUrl %s",
-  "code": "%s.setAnimationFromUrl(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setAnimationFromUrl(%s);"
  },
  {
   "name": "lottieSetRepeatCount",
@@ -5891,9 +4834,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.lottie setRepeatCount %d",
-  "code": "%s.setRepeatCount((int)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setRepeatCount((int)%s);"
  },
  {
   "name": "lottieSetSpeed",
@@ -5902,9 +4843,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.lottie setSpeed %d",
-  "code": "%s.setSpeed((float)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setSpeed((float)%s);"
  },
  {
   "name": "recyclerSetLayoutManager",
@@ -5913,9 +4852,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.recyclerview setLayoutManager",
-  "code": "%s.setLayoutManager(new LinearLayoutManager(this));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setLayoutManager(new LinearLayoutManager(this));"
  },
  {
   "name": "recyclerSetLayoutManagerHorizontal",
@@ -5924,9 +4861,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.recyclerview set Horizontal LayoutManager",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "recyclerSetHasFixedSize",
@@ -5935,9 +4870,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.recyclerview setHasFixedSize %b",
-  "code": "%s.setHasFixedSize(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setHasFixedSize(%s);"
  },
  {
   "name": "recyclerSmoothScrollToPosition",
@@ -5946,9 +4879,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.recyclerview smoothScrollToPosition %d",
-  "code": "%s.smoothScrollToPosition((int)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.smoothScrollToPosition((int)%s);"
  },
  {
   "name": "recyclerScrollToPositionWithOffset",
@@ -5957,9 +4888,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.recyclerview scrollToPosition %d offset %d ",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "recyclerscrollparam",
@@ -5968,9 +4897,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.recyclerscrollparam",
-  "code": "RecyclerView.%s",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "RecyclerView.%s"
  },
  {
   "name": "pagerscrollparam",
@@ -5979,9 +4906,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.pagerscrollparam",
-  "code": "ViewPager.%s",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "ViewPager.%s"
  },
  {
   "name": "pagerSetFragmentAdapter",
@@ -5990,9 +4915,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.viewpager setFragmentAdapter %m.fragmentAdapter TabCount %d",
-  "code": "%2$s.setTabCount(%3$s);\r\n%1$s.setAdapter(%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%2$s.setTabCount(%3$s);\r\n%1$s.setAdapter(%2$s);"
  },
  {
   "name": "pagerGetOffscreenPageLimit",
@@ -6001,9 +4924,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.viewpager getOffscreenPageLimit",
-  "code": "%s.getOffscreenPageLimit()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.getOffscreenPageLimit()"
  },
  {
   "name": "pagerSetOffscreenPageLimit",
@@ -6012,9 +4933,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.viewpager setOffscreenPageLimit %d",
-  "code": "%s.setOffscreenPageLimit((int)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setOffscreenPageLimit((int)%s);"
  },
  {
   "name": "pagerGetCurrentItem",
@@ -6023,9 +4942,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.viewpager getCurrentItem",
-  "code": "%s.getCurrentItem()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.getCurrentItem()"
  },
  {
   "name": "pagerSetCurrentItem",
@@ -6034,9 +4951,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.viewpager setCurrentItem %d",
-  "code": "%s.setCurrentItem((int)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setCurrentItem((int)%s);"
  },
  {
   "name": "onSwipeRefreshLayout",
@@ -6045,9 +4960,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "When %m.swiperefreshlayout refreshed",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "setRefreshing",
@@ -6056,9 +4969,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.swiperefreshlayout setRefreshing %b",
-  "code": "%s.setRefreshing(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setRefreshing(%s);"
  },
  {
   "name": "viewOnLongClick",
@@ -6067,9 +4978,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "When %m.view long clicked",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "viewOnTouch",
@@ -6078,9 +4987,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "When %m.view touched",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "checkboxOnChecked",
@@ -6089,9 +4996,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "When %m.checkbox checked",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "checkboxIsChecked",
@@ -6100,9 +5005,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "isChecked",
-  "code": "isChecked",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "isChecked"
  },
  {
   "name": "getBadgeCount",
@@ -6111,9 +5014,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.badgeview getBadgeCount",
-  "code": "%s.getBadgeCount();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.getBadgeCount();"
  },
  {
   "name": "setBadgeNumber",
@@ -6122,9 +5023,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.badgeview setBadgeNumber %d",
-  "code": "%s.setBadgeCount(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setBadgeCount(%s);"
  },
  {
   "name": "setBadgeString",
@@ -6133,9 +5032,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.badgeview setBadgeString %s",
-  "code": "%s.setBadgeCount(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setBadgeCount(%s);"
  },
  {
   "name": "setBadgeBackground",
@@ -6144,9 +5041,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.badgeview setBadgeBackground %m.color",
-  "code": "%s.setBadgeBackground(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setBadgeBackground(%s);"
  },
  {
   "name": "setBadgeTextColor",
@@ -6155,9 +5050,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.badgeview setBadgeTextColor %m.color",
-  "code": "%s.setTextColor(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setTextColor(%s);"
  },
  {
   "name": "setBadgeTextSize",
@@ -6166,9 +5059,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.badgeview setBadgeTextSize %d",
-  "code": "%s.setTextSize((int)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setTextSize((int)%s);"
  },
  {
   "name": "setCustomLetter",
@@ -6177,9 +5068,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.sidebar setCustomLetter String[] %s.inputOnly",
-  "code": "%s.setCustomLetter(new String[]%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setCustomLetter(new String[]%s);"
  },
  {
   "name": "setBubbleColor",
@@ -6188,9 +5077,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "BubbleLayout %m.view setBubbleColor %m.color",
-  "code": "%s.setBubbleColor(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setBubbleColor(%s);"
  },
  {
   "name": "setBubbleStrokeColor",
@@ -6199,9 +5086,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "BubbleLayout %m.view setStrokeColor %m.color",
-  "code": "%s.setStrokeColor(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setStrokeColor(%s);"
  },
  {
   "name": "setBubbleStrokeWidth",
@@ -6210,9 +5095,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "BubbleLayout %m.view setStrokeWidth %d",
-  "code": "%s.setStrokeWidth((float)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setStrokeWidth((float)%s);"
  },
  {
   "name": "setBubbleCornerRadius",
@@ -6221,9 +5104,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "BubbleLayout %m.view setCornerRadius %d",
-  "code": "%s.setCornersRadius((float)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setCornersRadius((float)%s);"
  },
  {
   "name": "setBubbleArrowHeight",
@@ -6232,9 +5113,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "BubbleLayout %m.view setArrowHeight %d",
-  "code": "%s.setArrowHeight((float)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setArrowHeight((float)%s);"
  },
  {
   "name": "setBubbleArrowWidth",
@@ -6243,9 +5122,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "BubbleLayout %m.view setArrowWidth %d",
-  "code": "%s.setArrowWidth((float)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setArrowWidth((float)%s);"
  },
  {
   "name": "setBubbleArrowPosition",
@@ -6254,9 +5131,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "BubbleLayout %m.view setArrowPosition %d",
-  "code": "%s.setArrowPosition((float)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setArrowPosition((float)%s);"
  },
  {
   "name": "patternToString",
@@ -6265,9 +5140,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.patternview getPattern from %m.listStr to String ",
-  "code": "PatternLockUtils.patternToString(%s, %s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "PatternLockUtils.patternToString(%s, %s)"
  },
  {
   "name": "patternToMD5",
@@ -6276,9 +5149,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.patternview getPattern from %m.listStr to MD5",
-  "code": "PatternLockUtils.patternToMD5(%s, %s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "PatternLockUtils.patternToMD5(%s, %s)"
  },
  {
   "name": "patternToSha1",
@@ -6287,9 +5158,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.patternview getPattern from %m.listStr to SHA1",
-  "code": "PatternLockUtils.patternToSha1(%s, %s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "PatternLockUtils.patternToSha1(%s, %s)"
  },
  {
   "name": "patternSetDotCount",
@@ -6298,9 +5167,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.patternview setDotCount %d ",
-  "code": "%s.setDotCount((int)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setDotCount((int)%s);"
  },
  {
   "name": "patternSetNormalStateColor",
@@ -6309,9 +5176,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.patternview setNormalStateColor %m.color",
-  "code": "%s.setNormalStateColor(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setNormalStateColor(%s);"
  },
  {
   "name": "patternSetCorrectStateColor",
@@ -6320,9 +5185,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.patternview setCorrectStateColor %m.color",
-  "code": "%s.setCorrectStateColor(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setCorrectStateColor(%s);"
  },
  {
   "name": "patternSetWrongStateColor",
@@ -6331,9 +5194,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.patternview setWrongStateColor %m.color",
-  "code": "%s.setWrongStateColor(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setWrongStateColor(%s);"
  },
  {
   "name": "patternSetViewMode",
@@ -6342,9 +5203,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.patternview setViewMode %m.patternviewmode",
-  "code": "%s.setViewMode(PatternLockView.PatternViewMode.%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setViewMode(PatternLockView.PatternViewMode.%s);"
  },
  {
   "name": "patternLockClear",
@@ -6353,9 +5212,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.patternview clearPattern",
-  "code": "%s.clearPattern();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.clearPattern();"
  },
  {
   "name": "tilSetBoxBgColor",
@@ -6364,9 +5221,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.textinputlayout setBoxBackgroundColor %m.color",
-  "code": "%s.setBoxBackgroundColor(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setBoxBackgroundColor(%s);"
  },
  {
   "name": "tilSetBoxStrokeColor",
@@ -6375,9 +5230,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.textinputlayout setBoxStrokeColor %m.color",
-  "code": "%s.setBoxStrokeColor(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setBoxStrokeColor(%s);"
  },
  {
   "name": "tilSetBoxBgMode",
@@ -6386,9 +5239,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.textinputlayout setBoxBackgroundMode %m.til_box_mode",
-  "code": "%s.setBoxBackgroundMode(TextInputLayout.BOX_BACKGROUND_%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setBoxBackgroundMode(TextInputLayout.BOX_BACKGROUND_%s);"
  },
  {
   "name": "tilSetBoxCornerRadii",
@@ -6397,9 +5248,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.textinputlayout setBoxCornerRadius TL %d TR %d BL %d BR %d ",
-  "code": "%s.setBoxCornerRadii((float)%s, (float)%s, (float)%s, (float)%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setBoxCornerRadii((float)%s, (float)%s, (float)%s, (float)%s);"
  },
  {
   "name": "tilSetError",
@@ -6408,9 +5257,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.textinputlayout setError %s ",
-  "code": "%s.setError(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setError(%s);"
  },
  {
   "name": "tilSetErrorEnabled",
@@ -6419,9 +5266,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.textinputlayout setErrorEnabled %b ",
-  "code": "%s.setErrorEnabled(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setErrorEnabled(%s);"
  },
  {
   "name": "tilSetCounterEnabled",
@@ -6430,9 +5275,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.textinputlayout setCounterEnabled %b ",
-  "code": "%s.setCounterEnabled(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setCounterEnabled(%s);"
  },
  {
   "name": "tilSetCounterMaxLength",
@@ -6441,9 +5284,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.textinputlayout setCounterMaxLength %d ",
-  "code": "%s.setCounterMaxLength(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setCounterMaxLength(%s);"
  },
  {
   "name": "tilGetCounterMaxLength",
@@ -6452,9 +5293,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.textinputlayout getCounterMaxLength",
-  "code": "%s.getCounterMaxLength()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.getCounterMaxLength()"
  },
  {
   "name": "YTPVLifecycle",
@@ -6463,9 +5302,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.youtubeview getLifecycle",
-  "code": "getLifecycle().addObserver(%1$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "getLifecycle().addObserver(%1$s);"
  },
  {
   "name": "YTPVSetListener",
@@ -6474,9 +5311,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.youtubeview addYouTubePlayerListener VideoID %s",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "YTPVSetListenerAutoplay",
@@ -6485,9 +5320,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.youtubeview addYouTubePlayerListener VideoID %s autoplay",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "launchApp",
@@ -6496,9 +5329,7 @@
   "color": "#2CA5E2",
   "palette": -1,
   "spec": "%m.intent set app package %s",
-  "code": "%s = getPackageManager().getLaunchIntentForPackage(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s = getPackageManager().getLaunchIntentForPackage(%s);"
  },
  {
   "name": "changeStatebarColour",
@@ -6507,9 +5338,7 @@
   "color": "#2CA5E2",
   "palette": -1,
   "spec": "%m.activity set statebar color %m.color",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "Dialog SetIcon",
@@ -6518,9 +5347,7 @@
   "color": "#2CA5E2",
   "palette": -1,
   "spec": "%m.dialog setIcon %m.resource_bg",
-  "code": "%s.setIcon(R.drawable.%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setIcon(R.drawable.%s);"
  },
  {
   "name": "ViewPagerNotifyOnDtatChange",
@@ -6529,9 +5356,7 @@
   "color": "#4A6CD4",
   "palette": -1,
   "spec": "%m.viewpager notifyDataSetChanged",
-  "code": "((PagerAdapter)%s.getAdapter()).notifyDataSetChanged();",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "((PagerAdapter)%s.getAdapter()).notifyDataSetChanged();"
  },
  {
   "name": "returnMap",
@@ -6540,9 +5365,7 @@
   "color": "#e1a92a",
   "palette": -1,
   "spec": "return %m.varMap",
-  "code": "return %s;",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "return %s;"
  },
  {
   "name": "returnListStr",
@@ -6551,9 +5374,7 @@
   "color": "#e1a92a",
   "palette": -1,
   "spec": "return %m.listStr",
-  "code": "return %s;",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "return %s;"
  },
  {
   "name": "returnListMap",
@@ -6562,9 +5383,7 @@
   "color": "#e1a92a",
   "palette": -1,
   "spec": "return %m.listMap",
-  "code": "return %s;",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "return %s;"
  },
  {
   "name": "returnView",
@@ -6573,9 +5392,7 @@
   "color": "#e1a92a",
   "palette": -1,
   "spec": "return %m.view",
-  "code": "return %s;",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "return %s;"
  },
  {
   "name": "repeatKnownNum",
@@ -6584,9 +5401,7 @@
   "color": "#e1a92a",
   "palette": -1,
   "spec": "repeat %d: %s.inputOnly ++",
-  "code": "for (int %2$s = 0; %2$s < (int)(%1$s); %2$s++) {\r\n%3$s\r\n}",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "for (int %2$s = 0; %2$s < (int)(%1$s); %2$s++) {\r\n%3$s\r\n}"
  },
  {
   "name": "whileLoop",
@@ -6595,9 +5410,7 @@
   "color": "#e1a92a",
   "palette": -1,
   "spec": "while %b",
-  "code": "while(%s) {\r\n%s\r\n}",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "while(%s) {\r\n%s\r\n}"
  },
  {
   "name": "tryCatch",
@@ -6606,9 +5419,7 @@
   "color": "#e1a92a",
   "palette": -1,
   "spec": "try",
-  "code": "try {\r\n%s\r\n} catch (Exception e) {\r\n%s\r\n}",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "try {\r\n%s\r\n} catch (Exception e) {\r\n%s\r\n}"
  },
  {
   "name": "switchStr",
@@ -6617,9 +5428,7 @@
   "color": "#e1a92a",
   "palette": -1,
   "spec": "switch %s",
-  "code": "switch(%s) {\r\n%s\r\n}",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "switch(%s) {\r\n%s\r\n}"
  },
  {
   "name": "switchNum",
@@ -6628,9 +5437,7 @@
   "color": "#e1a92a",
   "palette": -1,
   "spec": "switch %d",
-  "code": "switch((int)%s) {\r\n%s\r\n}",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "switch((int)%s) {\r\n%s\r\n}"
  },
  {
   "name": "caseStr",
@@ -6639,9 +5446,7 @@
   "color": "#e1a92a",
   "palette": -1,
   "spec": "case %s",
-  "code": "case %s: {\r\n%s\r\nbreak;\r\n}",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "case %s: {\r\n%s\r\nbreak;\r\n}"
  },
  {
   "name": "caseNum",
@@ -6650,9 +5455,7 @@
   "color": "#e1a92a",
   "palette": -1,
   "spec": "case %d",
-  "code": "case ((int)%s): {\r\n%s\r\nbreak;\r\n}",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "case ((int)%s): {\r\n%s\r\nbreak;\r\n}"
  },
  {
   "name": "defaultSwitch",
@@ -6661,9 +5464,7 @@
   "color": "#e1a92a",
   "palette": -1,
   "spec": "default",
-  "code": "default: {\r\n%s\r\nbreak;\r\n}",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "default: {\r\n%s\r\nbreak;\r\n}"
  },
  {
   "name": "returnString",
@@ -6672,9 +5473,7 @@
   "color": "#e1a92a",
   "palette": -1,
   "spec": "return %s",
-  "code": "return (%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "return (%s);"
  },
  {
   "name": "returnNumber",
@@ -6683,9 +5482,7 @@
   "color": "#e1a92a",
   "palette": -1,
   "spec": "return %d",
-  "code": "return (%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "return (%s);"
  },
  {
   "name": "returnBoolean",
@@ -6694,9 +5491,7 @@
   "color": "#e1a92a",
   "palette": -1,
   "spec": "return %b",
-  "code": "return (%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "return (%s);"
  },
  {
   "name": "reverseList",
@@ -6705,9 +5500,7 @@
   "color": "#cc5b22",
   "palette": -1,
   "spec": "reverse %m.list",
-  "code": "Collections.reverse(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Collections.reverse(%s);"
  },
  {
   "name": "shuffleList",
@@ -6716,9 +5509,7 @@
   "color": "#cc5b22",
   "palette": -1,
   "spec": "shuffle %m.list",
-  "code": "Collections.shuffle(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Collections.shuffle(%s);"
  },
  {
   "name": "sortList",
@@ -6727,9 +5518,7 @@
   "color": "#cc5b22",
   "palette": -1,
   "spec": "sort %m.listStr",
-  "code": "Collections.sort(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Collections.sort(%s);"
  },
  {
   "name": "sortListnum",
@@ -6738,9 +5527,7 @@
   "color": "#cc5b22",
   "palette": -1,
   "spec": "sort %m.listInt",
-  "code": "Collections.sort(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Collections.sort(%s);"
  },
  {
   "name": "swapInList",
@@ -6749,9 +5536,7 @@
   "color": "#cc5b22",
   "palette": -1,
   "spec": "swap %m.list position %d with %d",
-  "code": "Collections.swap(%s, (int)(%s), (int)(%s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Collections.swap(%s, (int)(%s), (int)(%s));"
  },
  {
   "name": "getMapAtPosListmap",
@@ -6760,9 +5545,7 @@
   "color": "#cc5b22",
   "palette": -1,
   "spec": "get Map at %d of %m.listMap",
-  "code": "%2$s.get((int)(%1$s))",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%2$s.get((int)(%1$s))"
  },
  {
   "name": "setMapAtPosListmap",
@@ -6771,9 +5554,7 @@
   "color": "#cc5b22",
   "palette": -1,
   "spec": "set %m.varMap at %d of %m.listMap",
-  "code": "%3$s.set((int)(%2$s), %1$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%3$s.set((int)(%2$s), %1$s);"
  },
  {
   "name": "setAtPosListstr",
@@ -6782,9 +5563,7 @@
   "color": "#cc5b22",
   "palette": -1,
   "spec": "set %s at %d of %m.listStr",
-  "code": "%3$s.set((int)%2$s, %1$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%3$s.set((int)%2$s, %1$s);"
  },
  {
   "name": "setAtPosListnum",
@@ -6793,9 +5572,7 @@
   "color": "#cc5b22",
   "palette": -1,
   "spec": "set %d at %d of %m.listInt",
-  "code": "%3$s.set((int)%2$s, %1$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%3$s.set((int)%2$s, %1$s);"
  },
  {
   "name": "GsonListTojsonString",
@@ -6804,9 +5581,7 @@
   "color": "#5cb722",
   "palette": -1,
   "spec": "%m.list to JSON String",
-  "code": "new Gson().toJson(%s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "new Gson().toJson(%s)"
  },
  {
   "name": "GsonStringToListString",
@@ -6815,9 +5590,7 @@
   "color": "#5cb722",
   "palette": -1,
   "spec": "JSON %s to %m.listStr",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "GsonStringToListNumber",
@@ -6826,9 +5599,7 @@
   "color": "#5cb722",
   "palette": -1,
   "spec": "JSON %s to %m.listInt",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "hashmapGetNumber",
@@ -6837,9 +5608,7 @@
   "color": "#ee7d15",
   "palette": -1,
   "spec": "%m.varMap get number key %s",
-  "code": "(double)%s.get(%s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "(double)%s.get(%s)"
  },
  {
   "name": "hashmapPutNumber",
@@ -6848,9 +5617,7 @@
   "color": "#ee7d15",
   "palette": -1,
   "spec": "%m.varMap put key %s value int %d",
-  "code": "%s.put(%s, (int)(%s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.put(%s, (int)(%s));"
  },
  {
   "name": "hashmapPutNumber2",
@@ -6859,9 +5626,7 @@
   "color": "#ee7d15",
   "palette": -1,
   "spec": "%m.varMap put key %s value double %d",
-  "code": "%s.put(%s, (double)(%s));",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.put(%s, (double)(%s));"
  },
  {
   "name": "hashmapGetBoolean",
@@ -6870,9 +5635,7 @@
   "color": "#ee7d15",
   "palette": -1,
   "spec": "%m.varMap get boolean key %s",
-  "code": "(boolean)%s.get(%s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "(boolean)%s.get(%s)"
  },
  {
   "name": "hashmapPutBoolean",
@@ -6881,9 +5644,7 @@
   "color": "#ee7d15",
   "palette": -1,
   "spec": "%m.varMap put key %s value %b",
-  "code": "%s.put(%s, %s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.put(%s, %s);"
  },
  {
   "name": "hashmapGetMap",
@@ -6892,9 +5653,7 @@
   "color": "#ee7d15",
   "palette": -1,
   "spec": "%m.varMap get Map key %s",
-  "code": "(HashMap<String,Object>)%s.get(%s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "(HashMap<String,Object>)%s.get(%s)"
  },
  {
   "name": "hashmapPutMap",
@@ -6903,9 +5662,7 @@
   "color": "#ee7d15",
   "palette": -1,
   "spec": "%m.varMap put key %s value %m.varMap",
-  "code": "%s.put(%s, %s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.put(%s, %s);"
  },
  {
   "name": "hashmapListstr",
@@ -6914,9 +5671,7 @@
   "color": "#ee7d15",
   "palette": -1,
   "spec": "%m.varMap get List String key %s",
-  "code": "(ArrayList<String>)%s.get(%s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "(ArrayList<String>)%s.get(%s)"
  },
  {
   "name": "hashmapPutListstr",
@@ -6925,9 +5680,7 @@
   "color": "#ee7d15",
   "palette": -1,
   "spec": "%m.varMap put key %s value %m.listStr",
-  "code": "%s.put(%s, %s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.put(%s, %s);"
  },
  {
   "name": "hashmapGetListmap",
@@ -6936,9 +5689,7 @@
   "color": "#ee7d15",
   "palette": -1,
   "spec": "%m.varMap get List Map key %s",
-  "code": "(ArrayList<HashMap<String,Object>>)%s.get(%s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "(ArrayList<HashMap<String,Object>>)%s.get(%s)"
  },
  {
   "name": "hashmapPutListmap",
@@ -6947,9 +5698,7 @@
   "color": "#ee7d15",
   "palette": -1,
   "spec": "%m.varMap put key %s value %m.listMap",
-  "code": "%s.put(%s, %s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.put(%s, %s);"
  },
  {
   "name": "asdBoolean",
@@ -6958,9 +5707,7 @@
   "color": "#5cb722",
   "palette": -1,
   "spec": "boolean %s.inputOnly",
-  "code": "%s",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s"
  },
  {
   "name": "asdNumber",
@@ -6969,9 +5716,7 @@
   "color": "#5cb722",
   "palette": -1,
   "spec": "number %s.inputOnly",
-  "code": "%s",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s"
  },
  {
   "name": "asdString",
@@ -6980,9 +5725,7 @@
   "color": "#5cb722",
   "palette": -1,
   "spec": "string %s.inputOnly",
-  "code": "%s",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s"
  },
  {
   "name": "RepeatKnownNumDescending",
@@ -6991,9 +5734,7 @@
   "color": "#e1a92a",
   "palette": -1,
   "spec": "repeat %d: %s.inputOnly --",
-  "code": "for (int %2$s = ((int) %1$s - 1); %2$s > -1; %2$s--) {\r\n%3$s\r\n}",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "for (int %2$s = ((int) %1$s - 1); %2$s > -1; %2$s--) {\r\n%3$s\r\n}"
  },
  {
   "name": "interstitialAdLoad",
@@ -7002,9 +5743,7 @@
   "color": "#2aa4e2",
   "palette": -1,
   "spec": "%m.interstitialad load in %m.activity",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "interstitialAdShow",
@@ -7013,9 +5752,7 @@
   "color": "#2aa4e2",
   "palette": -1,
   "spec": "%m.interstitialad show ad in %m.activity",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "interstitialAdIsLoaded",
@@ -7024,9 +5761,7 @@
   "color": "#2aa4e2",
   "palette": -1,
   "spec": "%m.interstitialad is loaded",
-  "code": "%1$s != null",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s != null"
  },
  {
   "name": "interstitialAdRegisterFullScreenContentCallback",
@@ -7035,9 +5770,7 @@
   "color": "#2aa4e2",
   "palette": -1,
   "spec": "",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "rewardedAdRegisterFullScreenContentCallback",
@@ -7046,9 +5779,7 @@
   "color": "#2aa4e2",
   "palette": -1,
   "spec": "",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "getResString",
@@ -7057,9 +5788,7 @@
   "color": "#7c83db",
   "palette": -1,
   "spec": "get String from %m.ResString",
-  "code": "getString(%s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "getString(%s)"
  },
  {
   "name": "caseStrAnd",
@@ -7068,9 +5797,7 @@
   "color": "#e1a92a",
   "palette": -1,
   "spec": "case %s and",
-  "code": "case %s:",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "case %s:"
  },
  {
   "name": "caseNumAnd",
@@ -7079,9 +5806,7 @@
   "color": "#e1a92a",
   "palette": -1,
   "spec": "case %d and",
-  "code": "case ((int)%s):",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "case ((int)%s):"
  },
  {
   "name": "continue",
@@ -7090,9 +5815,7 @@
   "color": "#e1a92a",
   "palette": -1,
   "spec": "continue",
-  "code": "continue;",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "continue;"
  },
  {
   "name": "isEmpty",
@@ -7101,9 +5824,7 @@
   "color": "#e1a92a",
   "palette": -1,
   "spec": "%s isEmpty",
-  "code": "%s.isEmpty()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.isEmpty()"
  },
  {
   "name": "fileutilcopydir",
@@ -7112,9 +5833,7 @@
   "color": "#a1887f",
   "palette": -1,
   "spec": "copy dir path %s to path %s",
-  "code": "FileUtil.copyDir(%1$s, %2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "FileUtil.copyDir(%1$s, %2$s);"
  },
  {
   "name": "instanceOfOperator",
@@ -7123,9 +5842,7 @@
   "color": "#e1a92a",
   "palette": -1,
   "spec": "%s instanceOf %s",
-  "code": "%1$s instanceof %2$s",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s instanceof %2$s"
  },
  {
   "name": "checkViewVisibility",
@@ -7134,9 +5851,7 @@
   "color": "#4a6cd4",
   "palette": -1,
   "spec": "visibility of %m.view equals %m.visible",
-  "code": "%s.getVisibility() == View.%s",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.getVisibility() == View.%s"
  },
  {
   "name": "intentHasExtra",
@@ -7145,9 +5860,7 @@
   "color": "#2ca5e2",
   "palette": -1,
   "spec": "Activity hasExtra key %s",
-  "code": "getIntent().hasExtra(%s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "getIntent().hasExtra(%s)"
  },
  {
   "name": "intentSetType",
@@ -7156,9 +5869,7 @@
   "color": "#2ca5e2",
   "palette": -1,
   "spec": "%m.intent setType %s",
-  "code": "%s.setType(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.setType(%s);"
  },
  {
   "name": "intentRemoveExtra",
@@ -7167,9 +5878,7 @@
   "color": "#2ca5e2",
   "palette": -1,
   "spec": "%m.intent removeExtra key %s",
-  "code": "%s.removeExtra(%s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.removeExtra(%s);"
  },
  {
   "name": "fileContainsData",
@@ -7178,9 +5887,7 @@
   "color": "#2ca5e2",
   "palette": -1,
   "spec": "%m.file contains %s",
-  "code": "%1$s.contains(%2$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.contains(%2$s)"
  },
  {
   "name": "viewGetChildAt",
@@ -7189,9 +5896,7 @@
   "color": "#4a6cd4",
   "palette": -1,
   "spec": "%m.view getChildAt %d",
-  "code": "%1$s.getChildAt(%2$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.getChildAt(%2$s)"
  },
  {
   "name": "strParseInteger",
@@ -7200,9 +5905,7 @@
   "color": "#5cb722",
   "palette": -1,
   "spec": "parse int %s",
-  "code": "Integer.parseInt(%s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "Integer.parseInt(%s)"
  },
  {
   "name": "stringSubSingle",
@@ -7211,9 +5914,7 @@
   "color": "#5cb722",
   "palette": -1,
   "spec": "%s subString %d",
-  "code": "%1$s.substring(%2$s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.substring(%2$s)"
  },
  {
   "name": "webviewGetProgress",
@@ -7222,9 +5923,7 @@
   "color": "#4a6cd4",
   "palette": -1,
   "spec": "%m.webview getProgress",
-  "code": "%1$s.getProgress()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.getProgress()"
  },
  {
   "name": "menuItemSetVisible",
@@ -7233,9 +5932,7 @@
   "color": "#4a6cd4",
   "palette": -1,
   "spec": "%m.MenuItem setVisible %b",
-  "code": "%1$s.setVisible(%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setVisible(%2$s);"
  },
  {
   "name": "menuItemSetEnabled",
@@ -7244,9 +5941,7 @@
   "color": "#4a6cd4",
   "palette": -1,
   "spec": "%m.MenuItem setEnabled %b",
-  "code": "%1$s.setEnabled(%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setEnabled(%2$s);"
  },
  {
   "name": "menuFindItem",
@@ -7255,9 +5950,7 @@
   "color": "#4a6cd4",
   "palette": -1,
   "spec": "MenuItem findItem %s.inputOnly",
-  "code": "menu.findItem(%s)",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "menu.findItem(%s)"
  },
  {
   "name": "listAddAll",
@@ -7266,9 +5959,7 @@
   "color": "#cc5b22",
   "palette": -1,
   "spec": "%m.listStr addAll from %m.list",
-  "code": "%1$s.addAll(%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.addAll(%2$s);"
  },
  {
   "name": "fileCanExecute",
@@ -7277,9 +5968,7 @@
   "color": "#a1887f",
   "palette": -1,
   "spec": "%m.File canExecute",
-  "code": "%s.canExecute()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.canExecute()"
  },
  {
   "name": "fileCanRead",
@@ -7288,9 +5977,7 @@
   "color": "#a1887f",
   "palette": -1,
   "spec": "%m.File canRead",
-  "code": "%s.canRead()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.canRead()"
  },
  {
   "name": "fileCanWrite",
@@ -7299,9 +5986,7 @@
   "color": "#a1887f",
   "palette": -1,
   "spec": "%m.File canWrite",
-  "code": "%s.canWrite()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.canWrite()"
  },
  {
   "name": "fileGetName",
@@ -7310,9 +5995,7 @@
   "color": "#a1887f",
   "palette": -1,
   "spec": "%m.File getName",
-  "code": "%s.getName()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.getName()"
  },
  {
   "name": "fileGetParent",
@@ -7321,9 +6004,7 @@
   "color": "#a1887f",
   "palette": -1,
   "spec": "%m.File getParent",
-  "code": "%s.getParent()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.getParent()"
  },
  {
   "name": "fileGetPath",
@@ -7332,9 +6013,7 @@
   "color": "#a1887f",
   "palette": -1,
   "spec": "%m.File getPath",
-  "code": "%s.getPath()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.getPath()"
  },
  {
   "name": "fileIsHidden",
@@ -7343,9 +6022,7 @@
   "color": "#a1887f",
   "palette": -1,
   "spec": "%m.File isHidden",
-  "code": "%s.isHidden()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%s.isHidden()"
  },
  {
   "name": "addPermission",
@@ -7354,9 +6031,7 @@
   "color": "#493F5A",
   "palette": -1,
   "spec": "Permission Command Block: add %m.Permission",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "removePermission",
@@ -7365,9 +6040,7 @@
   "color": "#493F5A",
   "palette": -1,
   "spec": "Permission Command Block: remove %m.Permission",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "addCustomVariable",
@@ -7376,9 +6049,7 @@
   "color": "#493F5A",
   "palette": -1,
   "spec": "Custom Variable Block: add variable %s",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "addInitializer",
@@ -7387,9 +6058,7 @@
   "color": "#493F5A",
   "palette": -1,
   "spec": "Initializer Block: add initializer %s",
-  "code": "",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": ""
  },
  {
   "name": "otpViewSetFieldCount",
@@ -7398,9 +6067,7 @@
   "color": "#4a6cd4",
   "palette": -1,
   "spec": "%m.otpview setFieldCount %d",
-  "code": "%1$s.setFieldCount(%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setFieldCount(%2$s);"
  },
  {
   "name": "otpViewSetOTPText",
@@ -7409,9 +6076,7 @@
   "color": "#4a6cd4",
   "palette": -1,
   "spec": "%m.otpview setOTPText %s",
-  "code": "%1$s.setOTPText(%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setOTPText(%2$s);"
  },
  {
   "name": "otpViewGetOTPText",
@@ -7420,9 +6085,7 @@
   "color": "#4a6cd4",
   "palette": -1,
   "spec": "%m.otpview getOTPText",
-  "code": "%1$s.getOTPText()",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.getOTPText()"
  },
  {
   "name": "otpViewSetOTPListener",
@@ -7432,8 +6095,7 @@
   "palette": -1,
   "spec": "%m.otpview onOTPEntered -> _otp",
   "code": "%1$s.setOTPListener(new OTPListener() {\r\npublic void onOTPEntered(String _otp) {\r\n%2$s\r\n}\r\n});",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "codeLambda": "%1$s.setOTPListener(_otp -> { %2$s });"
  },
  {
   "name": "signInButtonSetColorScheme",
@@ -7442,9 +6104,7 @@
   "color": "#4a6cd4",
   "palette": -1,
   "spec": "%m.signinbutton setColorScheme %m.SignButtonColor",
-  "code": "%1$s.setColorScheme(SignInButton.%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setColorScheme(SignInButton.%2$s);"
  },
  {
   "name": "signInButtonSetSize",
@@ -7453,9 +6113,7 @@
   "color": "#4a6cd4",
   "palette": -1,
   "spec": "%m.signinbutton setSize %m.SignButtonSize",
-  "code": "%1$s.setSize(SignInButton.%2$s);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1$s.setSize(SignInButton.%2$s);"
  },
  {
   "name": "bannerAdViewLoadAd",
@@ -7464,9 +6122,7 @@
   "color": "#4a6cd4",
   "palette": -1,
   "spec": "%m.adview load",
-  "code": "{\r\nAdRequest adRequest = new AdRequest.Builder().build();\r\n%1$s.loadAd(adRequest);\r\n}",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "{\r\nAdRequest adRequest = new AdRequest.Builder().build();\r\n%1$s.loadAd(adRequest);\r\n}"
  },
  {
   "name": "rewardedVideoAdLoad",
@@ -7475,9 +6131,7 @@
   "color": "#2ca5e2",
   "palette": -1,
   "spec": "%m.videoad load in %m.activity",
-  "code": "RewardedAd.load(%2$s.this, _reward_ad_unit_id, new AdRequest.Builder().build(), _%1$s_rewarded_ad_load_callback);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "RewardedAd.load(%2$s.this, _reward_ad_unit_id, new AdRequest.Builder().build(), _%1$s_rewarded_ad_load_callback);"
  },
  {
   "name": "rewardedVideoAdShow",
@@ -7486,8 +6140,6 @@
   "color": "#2ca5e2",
   "palette": -1,
   "spec": "%m.videoad show in %m.activity",
-  "code": "%1s.show(%2$s.this, _%1$s_on_user_earned_reward_listener);",
-  "codeDeprecation": null,
-  "codeLambda": null
+  "code": "%1s.show(%2$s.this, _%1$s_on_user_earned_reward_listener);"
  }
 ]
