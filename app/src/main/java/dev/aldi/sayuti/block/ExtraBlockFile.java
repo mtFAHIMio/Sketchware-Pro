@@ -1,18 +1,25 @@
 package dev.aldi.sayuti.block;
 
+import android.content.Context;
 import android.os.Environment;
 
 import com.google.gson.Gson;
 
 import java.io.File;
+import java.io.IOException;
+import java.io.InputStream;
+import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.HashMap;
 
 import mod.hey.studios.util.Helper;
 import mod.hilal.saif.blocks.BlocksHandler;
+import pro.sketchware.SketchApplication;
 import pro.sketchware.utility.FileUtil;
 
 public class ExtraBlockFile {
+
+    private static final String BUILT_IN_BLOCKS_ASSET = "blocks/blocks.json";
 
     public static final File EXTRA_BLOCKS_DATA_FILE = new File(Environment.getExternalStorageDirectory(),
             ".sketchware/resources/block/My Block/block.json");
@@ -25,10 +32,26 @@ public class ExtraBlockFile {
         ArrayList<HashMap<String, Object>> extraBlocks = new Gson().fromJson(getExtraBlockFile(), Helper.TYPE_MAP_LIST);
 
         buildInBlocks.clear();
-        BlocksHandler.builtInBlocks(buildInBlocks);
+        loadBuiltInBlocks(buildInBlocks);
         extraBlocks.addAll(buildInBlocks);
 
         return extraBlocks;
+    }
+
+    private static void loadBuiltInBlocks(ArrayList<HashMap<String, Object>> target) {
+        Context context = SketchApplication.getContext();
+        if (context != null) {
+            try (InputStream input = context.getAssets().open(BUILT_IN_BLOCKS_ASSET)) {
+                ArrayList<HashMap<String, Object>> blocks = new Gson().fromJson(
+                        new String(input.readAllBytes(), StandardCharsets.UTF_8), Helper.TYPE_MAP_LIST);
+                if (blocks != null) {
+                    target.addAll(blocks);
+                    return;
+                }
+            } catch (IOException ignored) {
+            }
+        }
+        BlocksHandler.builtInBlocks(target);
     }
 
     /**
