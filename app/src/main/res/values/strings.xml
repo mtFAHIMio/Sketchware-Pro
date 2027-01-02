@@ -478,6 +478,7 @@ But, components should be added manually for working correctly."</string>
     <string name="program_information_button_check_update">Check for Updates</string>
     <string name="program_information_button_reset_system">Reset settings</string>
     <string name="program_information_reset_system_complete_initialize">All of the data was initialized</string>
+    <string name="program_information_reset_system_confirm_data_delete">This will permanently delete all of your projects and data. This action cannot be undone. Are you sure you want to continue?</string>
     <string name="program_information_reset_system_title_all_settings">Reset all settings</string>
     <string name="program_information_reset_system_title_all_settings_data">Reset all settings and data</string>
     <string name="program_information_title_docs">Docs</string>

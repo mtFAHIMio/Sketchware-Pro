@@ -91,12 +91,36 @@ public class ProgramInfoActivity extends BaseAppCompatActivity {
                 int buttonId = radioGroup.getCheckedRadioButtonId();
                 boolean resetOnlySettings = buttonId != R.id.rb_all;
                 v.dismiss();
-                setResult(RESULT_OK, getIntent().putExtra("onlyConfig", resetOnlySettings));
-                finish();
+                if (resetOnlySettings) {
+                    confirmReset(resetOnlySettings);
+                } else {
+                    confirmDataReset();
+                }
             }
         });
         dialog.setNegativeButton(R.string.common_word_cancel, null);
         dialog.show();
+    }
+
+    // "Reset all settings and data" wipes every project, ask again before running it
+    private void confirmDataReset() {
+        new MaterialAlertDialogBuilder(this)
+                .setTitle(Helper.getResString(R.string.program_information_reset_system_title_all_settings_data))
+                .setIcon(R.drawable.rollback_96)
+                .setMessage(Helper.getResString(R.string.program_information_reset_system_confirm_data_delete))
+                .setPositiveButton(R.string.common_word_yes, (v, which) -> {
+                    if (!UiUtils.a()) {
+                        v.dismiss();
+                        confirmReset(false);
+                    }
+                })
+                .setNegativeButton(R.string.common_word_cancel, null)
+                .show();
+    }
+
+    private void confirmReset(boolean resetOnlySettings) {
+        setResult(RESULT_OK, getIntent().putExtra("onlyConfig", resetOnlySettings));
+        finish();
     }
 
     private void handleItem(View v) {
