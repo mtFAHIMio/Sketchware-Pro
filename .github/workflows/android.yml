@@ -2,8 +2,6 @@ name: Android CI
 
 on:
   push:
-    branches:
-      - 'main'
     paths:
       - '.github/workflows/android.yml'
       - 'app/**'
@@ -26,16 +24,10 @@ on:
       - 'gradlew.bat'
       - 'settings.gradle'
   workflow_dispatch:
-    inputs:
-      only_update_app_data:
-        description: 'Run only the Update App Data job'
-        required: false
-        type: boolean
-        default: false
 
 jobs:
   notifyTelegram:
-    if: "github.event_name == 'push' && !startsWith(github.event.head_commit.message, 'chore(main): release')"
+    if: github.event_name != 'push'
     name: Notify Telegram
     runs-on: ubuntu-latest
     steps:
@@ -60,7 +52,6 @@ jobs:
         continue-on-error: true
 
   build:
-    if: "(github.event_name != 'push' || !startsWith(github.event.head_commit.message, 'chore(main): release')) && !inputs.only_update_app_data"
     name: Build APKs
     runs-on: ubuntu-latest
     outputs:
@@ -87,48 +78,26 @@ jobs:
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v5
 
-      - name: Build Release APK
-        if: github.event_name != 'pull_request'
-        env:
-          SKETCHUB_API_KEY: ${{ secrets.SKETCHUB_API_KEY }}
-        run: gradle assembleRelease
-
       - name: Build Debug APK
-        if: github.event_name == 'pull_request'
         run: gradle assembleDebug
 
       - name: Set short SHA
         id: set_sha
         run: echo "short_sha=${GITHUB_SHA::7}" >> $GITHUB_OUTPUT
 
-      - name: Rename Release APK with commit hash
-        if: github.event_name != 'pull_request'
-        run: |
-          mv app/build/outputs/apk/release/app-release.apk \
-             app/build/outputs/apk/release/app-release-${{ steps.set_sha.outputs.short_sha }}.apk
-
       - name: Rename Debug APK with commit hash
-        if: github.event_name == 'pull_request'
         run: |
           mv app/build/outputs/apk/debug/app-debug.apk \
              app/build/outputs/apk/debug/app-debug-${{ steps.set_sha.outputs.short_sha }}.apk
 
-      - name: Upload Release APK
-        if: github.event_name != 'pull_request'
-        uses: actions/upload-artifact@v7
-        with:
-          name: apk-release-${{ steps.set_sha.outputs.short_sha }}
-          path: app/build/outputs/apk/release/app-release-${{ steps.set_sha.outputs.short_sha }}.apk
-
       - name: Upload Debug APK
-        if: github.event_name == 'pull_request'
         uses: actions/upload-artifact@v7
         with:
           name: apk-debug-${{ steps.set_sha.outputs.short_sha }}
           path: app/build/outputs/apk/debug/app-debug-${{ steps.set_sha.outputs.short_sha }}.apk
 
   aggregateAndSend:
-    if: github.event_name == 'push'
+    if: github.event_name != 'push'
     name: Send APKs to Telegram
     runs-on: ${{ vars.IS_USING_HOSTED_RUNNERS == 'true' && 'self-hosted' || 'ubuntu-latest' }}
     needs: build
@@ -175,11 +144,9 @@ jobs:
         continue-on-error: true
 
   updateAppData:
-    if: "github.event_name == 'push' || inputs.only_update_app_data"
+    if: github.event_name != 'push'
     name: Update App Data
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     steps:
       - uses: actions/checkout@v6
         with:
@@ -195,22 +162,17 @@ jobs:
           pip install requests
 
       - name: Run Update App Script
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python .github/workflows/update_app_data.py
 
       - name: Commit and Push Changes
+        env:
+          GH_ABOUT_APP_WORKFLOW_TOKEN: ${{ secrets.GH_ABOUT_APP_WORKFLOW_TOKEN }}
         run: |
-          mv about.json /tmp/about.json
           git checkout host
-          mv /tmp/about.json about.json
           git config --global user.name "Sketchware Pro Actions"
           git config --global user.email "hello@sketchware.pro"
           git add about.json
-          if git diff --cached --quiet; then
-            echo "No changes to about.json"
-          else
-            git commit -m "feat: Update app about screen data"
-            git push
-          fi
+          git commit -m "feat: Update app about screen data"
+          git push
+        continue-on-error: true
       
